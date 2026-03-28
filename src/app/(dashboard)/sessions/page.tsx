@@ -42,7 +42,7 @@ const STATUS_META: Record<SessionStatus, { label: string; icon: any; className: 
   completed: {
     label: "Completed",
     icon: CheckmarkCircle01Icon,
-    className: "border-[#00D4AA]/30 bg-[#00D4AA]/10 text-[#00D4AA] hover:bg-[#00D4AA]/10",
+    className: "border-teal/30 bg-teal/10 text-teal hover:bg-teal/10",
   },
   abandoned: {
     label: "Abandoned",
@@ -65,7 +65,7 @@ function DifficultyLabel({ value }: { value: string }) {
   const color =
     value === "Hard"         ? "text-destructive" :
     value === "Intermediate" ? "text-amber-500"   :
-                               "text-[#00D4AA]";
+                               "text-teal";
   return <span className={cn("text-xs capitalize font-medium", color)}>{value || "—"}</span>;
 }
 
@@ -168,7 +168,7 @@ function useColumns(
                 size="sm"
                 variant="outline"
                 onClick={() => onView(s.sessionId)}
-                className="gap-1.5 h-7 px-2.5 text-xs text-[#00D4AA] border-[#00D4AA]/30 hover:bg-[#00D4AA]/10 hover:text-[#00D4AA]"
+                className="gap-1.5 h-7 px-2.5 text-xs text-teal border-teal/30 hover:bg-teal/10 hover:text-teal"
               >
                 <HugeiconsIcon icon={EyeIcon} className="size-3" />
                 View

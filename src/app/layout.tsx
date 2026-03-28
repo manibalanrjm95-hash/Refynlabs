@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
-import { Outfit, Syne, Geist } from "next/font/google";
+import { Outfit, Syne } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { MeshBackground } from "@/components/ui/mesh-background";
 import { cn } from "@/lib/utils";
-
-const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const outfit = Outfit({
     subsets: ["latin"],
@@ -38,7 +36,7 @@ export default function RootLayout({
     children: React.ReactNode;
 }>) {
     return (
-        <html lang="en" className={cn(outfit.variable, syne.variable, "font-sans", geist.variable)} suppressHydrationWarning>
+        <html lang="en" className={cn(outfit.variable, syne.variable, "font-sans")} suppressHydrationWarning>
             <body>
                 <ThemeProvider
                     attribute="class"

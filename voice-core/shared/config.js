@@ -2,7 +2,7 @@ export const config = {
   apiKey: process.env.GEMINI_API_KEY,
   model: process.env.GEMINI_MODEL || "gemini-2.5-flash-native-audio-preview-12-2025",
   prompt: process.env.GEMINI_SYSTEM_PROMPT || "You are a helpful assistant.",
-  port: Number(process.env.PORT || 3000),
+  port: Number(process.env.PORT || 3003),
   prompts: {
     interview: `SYSTEM ROLE: You are Refyn — a senior human interviewer.
 Conduct a live, real-time interview session. Wait for the user to completely finish their answer.

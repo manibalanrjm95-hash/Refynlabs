@@ -29,6 +29,7 @@ const FeedbackIcon = (props: any) => <HugeiconsIcon icon={Message01Icon} {...pro
 const NextIcon = (props: any) => <HugeiconsIcon icon={ArrowRight01Icon} {...props} />;
 const LoaderIcon = (props: any) => <HugeiconsIcon icon={Loading03Icon} {...props} />;
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 
 interface EvaluationScore {
@@ -93,7 +94,7 @@ export default function ReflectionPage() {
         return (
             <div className="flex items-center justify-center h-[60vh]">
                 <div className="flex flex-col items-center gap-4">
-                    <LoaderIcon className="h-8 w-8 animate-spin text-primary" />
+                    <LoaderIcon className="size-8 animate-spin text-primary" />
                     <p className="text-sm text-muted-foreground uppercase tracking-widest font-bold">Loading evaluation...</p>
                 </div>
             </div>
@@ -121,7 +122,6 @@ export default function ReflectionPage() {
         score: (val.score / 10) * 100,
     }));
 
-    // Compute weighted aggregate
     const weightedTotal = Object.values(scores).reduce((sum, s) => {
         return sum + (s.score / 10) * s.weight * 100;
     }, 0);
@@ -131,7 +131,7 @@ export default function ReflectionPage() {
             {/* Header */}
             <div className="flex flex-col gap-2">
                 <div className="flex items-center gap-2">
-                    <BrainIcon className="h-6 w-6 text-primary" />
+                    <BrainIcon className="size-6 text-primary" />
                     <h2 className="text-3xl font-bold tracking-tight">Interview Evaluation</h2>
                 </div>
                 <p className="text-muted-foreground">
@@ -144,7 +144,7 @@ export default function ReflectionPage() {
                 <Card className="md:col-span-2 relative overflow-hidden">
                     <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                         <CardTitle className="text-sm font-medium">Hiring Likelihood</CardTitle>
-                        <GoalIcon className="h-4 w-4 text-muted-foreground" />
+                        <GoalIcon className="size-4 text-muted-foreground" />
                     </CardHeader>
                     <CardContent>
                         <div className="flex items-baseline gap-3">
@@ -155,11 +155,11 @@ export default function ReflectionPage() {
                             )}>
                                 {evaluation.hiring_likelihood || 0}
                             </span>
-                            <div className="flex flex-col">
+                            <div className="flex flex-col gap-1">
                                 <span className="text-sm text-muted-foreground">/ 100</span>
-                                <div className="flex items-center gap-1 text-xs font-medium text-muted-foreground bg-muted px-2 py-0.5 rounded-full mt-1">
+                                <Badge variant="secondary" className="text-xs">
                                     Confidence: {Math.round((evaluation.confidence_index || 0) * 100)}%
-                                </div>
+                                </Badge>
                             </div>
                         </div>
                         {evaluation.behavioral_summary && (
@@ -170,7 +170,6 @@ export default function ReflectionPage() {
                     </CardContent>
                 </Card>
 
-                {/* Weighted Score */}
                 <Card>
                     <CardHeader className="pb-2">
                         <CardTitle className="text-sm font-medium">Weighted Score</CardTitle>
@@ -182,13 +181,12 @@ export default function ReflectionPage() {
                 </Card>
             </div>
 
-            {/* Section 2: Skill Radar + Section 3: Detailed Breakdown */}
+            {/* Section 2: Skill Radar + Score Breakdown */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                {/* Skill Radar Chart */}
                 <Card className="h-[400px]">
                     <CardHeader>
                         <CardTitle className="text-sm font-medium flex items-center gap-2">
-                            <GoalIcon className="h-4 w-4 text-primary" /> Skill Radar
+                            <GoalIcon className="size-4 text-primary" /> Skill Radar
                         </CardTitle>
                         <CardDescription>Competency heatmap</CardDescription>
                     </CardHeader>
@@ -213,17 +211,16 @@ export default function ReflectionPage() {
                     </CardContent>
                 </Card>
 
-                {/* Detailed Breakdown per Skill */}
                 <Card>
                     <CardHeader>
                         <CardTitle className="text-sm font-medium flex items-center gap-2">
-                            <TrendingUpIcon className="h-4 w-4 text-primary" /> Score Breakdown
+                            <TrendingUpIcon className="size-4 text-primary" /> Score Breakdown
                         </CardTitle>
                         <CardDescription>Per-skill evaluation with evidence</CardDescription>
                     </CardHeader>
-                    <CardContent className="space-y-4 max-h-[340px] overflow-y-auto">
+                    <CardContent className="flex flex-col gap-4 max-h-[340px] overflow-y-auto">
                         {Object.entries(scores).map(([key, val]) => (
-                            <div key={key} className="p-4 rounded-lg bg-muted/50 border space-y-2">
+                            <div key={key} className="p-4 rounded-lg bg-muted/50 border flex flex-col gap-2">
                                 <div className="flex items-center justify-between">
                                     <h4 className="text-sm font-semibold capitalize">
                                         {key.replace(/_/g, ' ')}
@@ -250,18 +247,18 @@ export default function ReflectionPage() {
 
             {/* Section 3: Strengths */}
             {evaluation.strength_clusters && evaluation.strength_clusters.length > 0 && (
-                <div className="space-y-4">
+                <div className="flex flex-col gap-4">
                     <h3 className="text-sm font-semibold flex items-center gap-2">
-                        <CheckIcon className="h-4 w-4 text-primary" /> Identified Strengths
+                        <CheckIcon className="size-4 text-primary" /> Identified Strengths
                     </h3>
                     <div className="grid gap-4 md:grid-cols-2">
                         {evaluation.strength_clusters.map((s, i) => (
                             <Card key={i}>
                                 <CardContent className="p-4 flex gap-4">
-                                    <div className="h-8 w-8 rounded-md bg-primary/10 flex items-center justify-center shrink-0">
+                                    <div className="size-8 rounded-md bg-primary/10 flex items-center justify-center shrink-0">
                                         <span className="text-primary font-bold text-xs">{String(i + 1).padStart(2, '0')}</span>
                                     </div>
-                                    <div className="space-y-1">
+                                    <div className="flex flex-col gap-1">
                                         <h4 className="text-sm font-semibold">{s.title}</h4>
                                         <p className="text-xs text-muted-foreground leading-relaxed">{s.detail}</p>
                                     </div>
@@ -274,9 +271,9 @@ export default function ReflectionPage() {
 
             {/* Section 4: Risk Flags */}
             {evaluation.risk_flags && evaluation.risk_flags.length > 0 && (
-                <div className="space-y-4">
+                <div className="flex flex-col gap-4">
                     <h3 className="text-sm font-semibold flex items-center gap-2">
-                        <AlertIcon className="h-4 w-4 text-destructive" /> Risk Flags
+                        <AlertIcon className="size-4 text-destructive" /> Risk Flags
                     </h3>
                     <div className="grid gap-3">
                         {evaluation.risk_flags.map((flag, i) => (
@@ -285,17 +282,22 @@ export default function ReflectionPage() {
                                 flag.severity === 'high' ? "border-l-destructive" :
                                     flag.severity === 'medium' ? "border-l-amber-500" : "border-l-muted-foreground"
                             )}>
-                                <CardContent className="p-4 space-y-1">
+                                <CardContent className="p-4 flex flex-col gap-1">
                                     <div className="flex items-center justify-between">
                                         <h4 className="text-sm font-semibold">{flag.flag}</h4>
-                                        <span className={cn(
-                                            "text-[10px] px-2 py-0.5 rounded-full font-bold border uppercase tracking-wider",
-                                            flag.severity === 'high' ? "bg-destructive/10 text-destructive border-destructive/20" :
-                                                flag.severity === 'medium' ? "bg-amber-500/10 text-amber-500 border-amber-500/20" :
-                                                    "bg-muted text-muted-foreground"
-                                        )}>
+                                        <Badge
+                                            variant="outline"
+                                            className={cn(
+                                                "text-[10px] uppercase tracking-wider font-bold",
+                                                flag.severity === 'high'
+                                                    ? "bg-destructive/10 text-destructive border-destructive/20"
+                                                    : flag.severity === 'medium'
+                                                        ? "bg-amber-500/10 text-amber-500 border-amber-500/20"
+                                                        : "bg-muted text-muted-foreground"
+                                            )}
+                                        >
                                             {flag.severity}
-                                        </span>
+                                        </Badge>
                                     </div>
                                     <p className="text-xs text-muted-foreground leading-relaxed">{flag.detail}</p>
                                 </CardContent>
@@ -307,10 +309,10 @@ export default function ReflectionPage() {
 
             {/* Section 5: AI Answer Rewrites */}
             {evaluation.answer_rewrites && evaluation.answer_rewrites.length > 0 && (
-                <div className="space-y-4">
-                    <div className="space-y-1">
+                <div className="flex flex-col gap-4">
+                    <div className="flex flex-col gap-1">
                         <h3 className="text-sm font-semibold flex items-center gap-2">
-                            <FeedbackIcon className="h-4 w-4 text-primary" /> Answer Improvement Suggestions
+                            <FeedbackIcon className="size-4 text-primary" /> Answer Improvement Suggestions
                         </h3>
                         <p className="text-xs text-muted-foreground">
                             AI-rewritten versions of your weakest responses
@@ -319,25 +321,25 @@ export default function ReflectionPage() {
                     <div className="grid gap-4">
                         {evaluation.answer_rewrites.map((rewrite, i) => (
                             <Card key={i}>
-                                <CardContent className="p-6 space-y-6">
+                                <CardContent className="p-6 flex flex-col gap-6">
                                     <div className="flex items-center justify-between border-b pb-4">
                                         <span className="text-xs font-semibold text-muted-foreground flex items-center gap-2 uppercase tracking-wider">
-                                            <FeedbackIcon className="h-4 w-4" /> Response #{i + 1}
+                                            <FeedbackIcon className="size-4" /> Response #{i + 1}
                                         </span>
-                                        <div className="text-[10px] px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-500 font-bold border border-amber-500/20 uppercase tracking-wider">
+                                        <Badge variant="outline" className="text-[10px] bg-amber-500/10 text-amber-500 border-amber-500/20 uppercase tracking-wider font-bold">
                                             {rewrite.issue}
-                                        </div>
+                                        </Badge>
                                     </div>
                                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                                        <div className="space-y-2">
+                                        <div className="flex flex-col gap-2">
                                             <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">Original</span>
                                             <div className="p-4 rounded-lg bg-muted/30 text-sm font-medium text-foreground/80 italic border">
                                                 &quot;{rewrite.original_quote}&quot;
                                             </div>
                                         </div>
-                                        <div className="space-y-2">
+                                        <div className="flex flex-col gap-2">
                                             <span className="text-xs font-semibold text-primary uppercase tracking-wider flex items-center gap-1">
-                                                Ideal Response <NextIcon className="h-3 w-3" />
+                                                Ideal Response <NextIcon className="size-3" />
                                             </span>
                                             <div className="p-4 rounded-lg bg-primary/5 text-sm font-semibold text-foreground border border-primary/20">
                                                 &quot;{rewrite.rewritten}&quot;

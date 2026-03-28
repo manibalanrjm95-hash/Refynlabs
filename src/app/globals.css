@@ -38,6 +38,7 @@
     --sidebar-accent-foreground: oklch(0.205 0 0);
     --sidebar-border: oklch(0.922 0 0);
     --sidebar-ring: oklch(0.708 0 0);
+    --teal: 168 100% 42%;
 
     /* Large-surface gradients (light) */
     --app-gradient: radial-gradient(900px circle at 25% 18%, rgba(232, 80, 2, 0.1) 0%, rgba(193, 8, 1, 0.05) 38%, rgba(255, 255, 255, 0) 68%),
@@ -77,6 +78,7 @@
     --sidebar-accent-foreground: oklch(0.985 0 0);
     --sidebar-border: oklch(1 0 0 / 10%);
     --sidebar-ring: oklch(0.556 0 0);
+    --teal: 168 100% 42%;
 
     /* Branding Multi-Stop Gradient implementation for large surfaces */
     --app-gradient: linear-gradient(135deg, 

@@ -25,14 +25,14 @@ export function MetricsCard({
                 <CardTitle className="text-sm font-medium">
                     {title}
                 </CardTitle>
-                <Icon className="h-4 w-4 text-muted-foreground transition-colors group-hover:text-primary group-hover:animate-icon-soft-pulse" />
+                <Icon className="size-4 text-muted-foreground transition-colors group-hover:text-primary group-hover:animate-icon-soft-pulse" />
             </CardHeader>
             <CardContent>
                 <div className="text-2xl font-bold">{value}</div>
                 <p className="text-xs text-muted-foreground">
                     <span className={cn(
                         "mr-1",
-                        trend === "up" ? "text-emerald-500" : "text-rose-500"
+                        trend === "up" ? "text-emerald-500" : "text-destructive"
                     )}>
                         {trend === "up" ? "+" : "-"}{change}
                     </span>

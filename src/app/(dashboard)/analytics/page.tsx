@@ -29,8 +29,8 @@ const AwardIcon = (props: any) => <HugeiconsIcon icon={Award01Icon} {...props} /
 const AlertIcon = (props: any) => <HugeiconsIcon icon={AlertCircleIcon} {...props} />;
 const ClockIcon = (props: any) => <HugeiconsIcon icon={Clock01Icon} {...props} />;
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 
-// Mock Data for 30-Day Trajectory
 const trajectoryData = [
     { date: "Oct 1", score: 65 },
     { date: "Oct 5", score: 68 },
@@ -41,7 +41,6 @@ const trajectoryData = [
     { date: "Nov 9", score: 87 },
 ];
 
-// Mock Data for Skill Progression
 const skillProgressionData = [
     { skill: "Sys Design", prev: 60, current: 85 },
     { skill: "Comms", prev: 75, current: 92 },
@@ -55,7 +54,7 @@ export default function AnalyticsPage() {
             {/* Header */}
             <div className="flex flex-col gap-2">
                 <div className="flex items-center gap-3">
-                    <ActivityIcon className="h-8 w-8 text-primary" />
+                    <ActivityIcon className="size-8 text-primary" />
                     <h2 className="text-3xl font-bold tracking-tight">Global Analytics</h2>
                 </div>
                 <p className="text-muted-foreground">
@@ -68,63 +67,58 @@ export default function AnalyticsPage() {
                 <Card>
                     <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                         <CardTitle className="text-sm font-medium">Global Readiness</CardTitle>
-                        <TrendingUp className="h-4 w-4 text-muted-foreground" />
+                        <TrendingUp className="size-4 text-muted-foreground" />
                     </CardHeader>
                     <CardContent>
                         <div className="text-2xl font-bold">78<span className="text-sm font-normal text-muted-foreground ml-1">/100</span></div>
-                        <p className="text-xs text-emerald-500 font-medium flex items-center gap-1 mt-1">
-                            <TrendingUp className="h-3 w-3" /> +12% this month
-                        </p>
+                        <div className="flex items-center gap-1 mt-1">
+                            <Badge variant="secondary" className="text-emerald-500 gap-1">
+                                <TrendingUp className="size-3" /> +12% this month
+                            </Badge>
+                        </div>
                     </CardContent>
                 </Card>
 
                 <Card>
                     <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                         <CardTitle className="text-sm font-medium">Total Sessions</CardTitle>
-                        <CalendarIcon className="h-4 w-4 text-muted-foreground" />
+                        <CalendarIcon className="size-4 text-muted-foreground" />
                     </CardHeader>
                     <CardContent>
                         <div className="text-2xl font-bold">14</div>
-                        <p className="text-xs text-muted-foreground mt-1">
-                            Across 3 Roles
-                        </p>
+                        <p className="text-xs text-muted-foreground mt-1">Across 3 Roles</p>
                     </CardContent>
                 </Card>
 
                 <Card>
                     <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                         <CardTitle className="text-sm font-medium">Top Skill</CardTitle>
-                        <AwardIcon className="h-4 w-4 text-emerald-500" />
+                        <AwardIcon className="size-4 text-emerald-500" />
                     </CardHeader>
                     <CardContent>
                         <div className="text-2xl font-bold">Comms</div>
-                        <p className="text-xs text-muted-foreground mt-1">
-                            Average Score: 92
-                        </p>
+                        <p className="text-xs text-muted-foreground mt-1">Average Score: 92</p>
                     </CardContent>
                 </Card>
 
                 <Card>
                     <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
                         <CardTitle className="text-sm font-medium">Focus Area</CardTitle>
-                        <AlertIcon className="h-4 w-4 text-amber-500" />
+                        <AlertIcon className="size-4 text-amber-500" />
                     </CardHeader>
                     <CardContent>
                         <div className="text-2xl font-bold">Algorithms</div>
-                        <p className="text-xs text-muted-foreground mt-1">
-                            Average Score: 62
-                        </p>
+                        <p className="text-xs text-muted-foreground mt-1">Average Score: 62</p>
                     </CardContent>
                 </Card>
             </div>
 
             {/* Middle Row: Temporal Charts */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                {/* 30-Day Trajectory */}
                 <Card>
                     <CardHeader>
                         <CardTitle className="text-sm font-medium flex items-center gap-2">
-                            <TrendingUp className="h-4 w-4 text-primary" /> 30-Day Trajectory
+                            <TrendingUp className="size-4 text-primary" /> 30-Day Trajectory
                         </CardTitle>
                         <CardDescription>Readiness score across recent sessions</CardDescription>
                     </CardHeader>
@@ -165,11 +159,10 @@ export default function AnalyticsPage() {
                     </CardContent>
                 </Card>
 
-                {/* Skill Progression */}
                 <Card>
                     <CardHeader>
                         <CardTitle className="text-sm font-medium flex items-center gap-2">
-                            <ActivityIcon className="h-4 w-4 text-primary" /> Skill Progression
+                            <ActivityIcon className="size-4 text-primary" /> Skill Progression
                         </CardTitle>
                         <CardDescription>Current performance compared to initial baseline</CardDescription>
                     </CardHeader>
@@ -209,7 +202,7 @@ export default function AnalyticsPage() {
             <Card>
                 <CardHeader>
                     <CardTitle className="text-lg font-semibold flex items-center gap-2">
-                        <ClockIcon className="h-5 w-5 text-primary" /> Behavioral Insights
+                        <ClockIcon className="size-5 text-primary" /> Behavioral Insights
                     </CardTitle>
                     <CardDescription>Aggregated delivery metrics across all sessions</CardDescription>
                 </CardHeader>
@@ -221,7 +214,7 @@ export default function AnalyticsPage() {
                                 <span className="text-2xl font-bold">135</span>
                                 <span className="text-xs text-muted-foreground uppercase font-semibold">wpm</span>
                             </div>
-                            <span className="text-xs text-emerald-500 font-medium">Optimal speaking rate</span>
+                            <Badge variant="secondary" className="w-fit text-emerald-500">Optimal speaking rate</Badge>
                         </div>
 
                         <div className="flex flex-col gap-2 p-6 rounded-lg bg-muted/50 border">
@@ -239,12 +232,11 @@ export default function AnalyticsPage() {
                                 <span className="text-2xl font-bold">2.4</span>
                                 <span className="text-xs text-muted-foreground uppercase font-semibold">per min</span>
                             </div>
-                            <span className="text-xs text-amber-500 font-medium">Slightly elevated</span>
+                            <Badge variant="secondary" className="w-fit text-amber-500">Slightly elevated</Badge>
                         </div>
                     </div>
                 </CardContent>
             </Card>
-
         </div>
     );
 }

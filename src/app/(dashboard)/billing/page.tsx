@@ -3,8 +3,10 @@
 import React, { useState, useCallback } from "react";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { Loading03Icon, CheckmarkCircle01Icon } from "@hugeicons/core-free-icons";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { Card, CardContent, CardHeader } from "@/components/ui/card";
 
-// Phone + signal wave icon matching the ElevenLabs reference
 function PhoneSignalIcon({ className }: { className?: string }) {
     return (
         <svg
@@ -81,7 +83,6 @@ const PLANS = [
     },
 ];
 
-// Unique hover gradient per plan
 const PLAN_HOVER_GRADIENTS: Record<string, string> = {
     free:    "linear-gradient(135deg, #00d4aa 0%, #0099cc 50%, #7B61FF 100%)",
     starter: "linear-gradient(150deg, #3b12a8 0%, #7c44e8 30%, #d45bc8 58%, #e8622a 82%, #c83a20 100%)",
@@ -89,7 +90,6 @@ const PLAN_HOVER_GRADIENTS: Record<string, string> = {
     pro:     "linear-gradient(135deg, #ff6b35 0%, #f7c59f 40%, #eb3349 100%)",
 };
 
-// Razorpay checkout script loader
 declare global {
     interface Window {
         Razorpay: new (options: Record<string, unknown>) => { open: () => void };
@@ -123,11 +123,9 @@ export default function BillingPage() {
         setIsUpgrading(planId);
 
         try {
-            // 1. Load Razorpay SDK
             const loaded = await loadRazorpayScript();
             if (!loaded) throw new Error("Failed to load Razorpay");
 
-            // 2. Create order on server
             const res = await fetch("/api/v1/billing/create-order", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
@@ -136,7 +134,6 @@ export default function BillingPage() {
             const { orderId, amount, currency, error } = await res.json();
             if (error) throw new Error(error);
 
-            // 3. Open Razorpay checkout
             await new Promise<void>((resolve, reject) => {
                 const options = {
                     key: process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID,
@@ -147,7 +144,6 @@ export default function BillingPage() {
                     order_id: orderId,
                     handler: async (response: Record<string, string>) => {
                         try {
-                            // 4. Verify payment signature
                             const verifyRes = await fetch("/api/v1/billing/verify-payment", {
                                 method: "POST",
                                 headers: { "Content-Type": "application/json" },
@@ -172,7 +168,7 @@ export default function BillingPage() {
                     modal: {
                         ondismiss: () => reject(new Error("Payment cancelled")),
                     },
-                    theme: { color: "#7B61FF" },
+                    theme: { color: "hsl(var(--primary))" },
                 };
 
                 const rzp = new window.Razorpay(options);
@@ -193,17 +189,14 @@ export default function BillingPage() {
 
             {/* Page title */}
             <div>
-                <h2 className="text-2xl font-bold text-[#111111]">Billing &amp; Plans</h2>
-                <p className="text-sm text-[#666666] mt-1">
+                <h2 className="text-2xl font-bold text-foreground">Billing &amp; Plans</h2>
+                <p className="text-sm text-muted-foreground mt-1">
                     Manage your subscription and upgrade your interview limits.
                 </p>
             </div>
 
             {/* 4-column pricing grid */}
-            <div
-                className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 rounded-[20px] overflow-hidden"
-                style={{ border: "1px solid #e0e0e0" }}
-            >
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 rounded-[20px] overflow-hidden border border-border">
                 {PLANS.map((plan, planIndex) => {
                     const isActive = activePlan === plan.id;
                     const isProcessing = isUpgrading === plan.id;
@@ -214,14 +207,14 @@ export default function BillingPage() {
                             key={plan.id}
                             className="flex flex-col gap-3 p-5"
                             style={{
-                                borderRight: !isLast ? "1px solid #e0e0e0" : "none",
-                                borderBottom: planIndex < PLANS.length - 1 ? "1px solid #e0e0e0" : "none",
+                                borderRight: !isLast ? "1px solid hsl(var(--border))" : "none",
+                                borderBottom: planIndex < PLANS.length - 1 ? "1px solid hsl(var(--border))" : "none",
                             }}
                         >
-                            {/* ── Top card ── */}
+                            {/* Top gradient card */}
                             <div
-                                className="relative rounded-[18px] overflow-hidden flex flex-col cursor-default"
-                                style={{ height: "195px", padding: "18px 20px", backgroundColor: "#f2f2f2" }}
+                                className="relative rounded-[18px] overflow-hidden flex flex-col cursor-default bg-muted"
+                                style={{ height: "195px", padding: "18px 20px" }}
                                 onMouseEnter={() => setHoveredCard(plan.id)}
                                 onMouseLeave={() => setHoveredCard(null)}
                             >
@@ -254,51 +247,48 @@ export default function BillingPage() {
                                 {/* Plan name + Popular badge */}
                                 <div className="relative z-10 flex items-start justify-between gap-2">
                                     <span
-                                        className="text-[1.2rem] font-bold leading-tight"
+                                        className="text-[1.2rem] font-bold leading-tight transition-colors duration-[350ms]"
                                         style={{
-                                            color: isActive || hoveredCard === plan.id ? "#ffffff" : "#111111",
-                                            transition: "color 0.35s ease",
+                                            color: isActive || hoveredCard === plan.id ? "#ffffff" : "hsl(var(--foreground))",
                                         }}
                                     >
                                         {plan.name}
                                     </span>
                                     {plan.popular && (
-                                        <span
-                                            className="text-[11px] font-medium px-2.5 py-[3px] rounded-full mt-0.5 shrink-0"
+                                        <Badge
+                                            variant="outline"
+                                            className="mt-0.5 shrink-0 transition-all duration-[350ms]"
                                             style={{
-                                                border: isActive || hoveredCard === plan.id
-                                                    ? "1px solid rgba(255,255,255,0.4)"
-                                                    : "1px solid rgba(0,0,0,0.2)",
-                                                color: isActive || hoveredCard === plan.id ? "rgba(255,255,255,0.9)" : "#111111",
+                                                borderColor: isActive || hoveredCard === plan.id
+                                                    ? "rgba(255,255,255,0.4)"
+                                                    : "hsl(var(--border))",
+                                                color: isActive || hoveredCard === plan.id ? "rgba(255,255,255,0.9)" : "hsl(var(--foreground))",
                                                 backgroundColor: isActive || hoveredCard === plan.id
                                                     ? "rgba(255,255,255,0.15)"
-                                                    : "rgba(255,255,255,0.7)",
-                                                transition: "all 0.35s ease",
+                                                    : "hsl(var(--background))",
                                             }}
                                         >
                                             Popular
-                                        </span>
+                                        </Badge>
                                     )}
                                 </div>
 
                                 {/* Price */}
                                 <div className="relative z-10 mt-auto">
                                     <span
-                                        className="text-[2.2rem] font-bold leading-none"
+                                        className="text-[2.2rem] font-bold leading-none transition-colors duration-[350ms]"
                                         style={{
-                                            color: isActive || hoveredCard === plan.id ? "#ffffff" : "#111111",
-                                            transition: "color 0.35s ease",
+                                            color: isActive || hoveredCard === plan.id ? "#ffffff" : "hsl(var(--foreground))",
                                         }}
                                     >
                                         {plan.price}
                                     </span>
                                     <span
-                                        className="text-[13px] ml-1.5"
+                                        className="text-[13px] ml-1.5 transition-colors duration-[350ms]"
                                         style={{
                                             color: isActive || hoveredCard === plan.id
                                                 ? "rgba(255,255,255,0.65)"
-                                                : "#888888",
-                                            transition: "color 0.35s ease",
+                                                : "hsl(var(--muted-foreground))",
                                         }}
                                     >
                                         {plan.period}
@@ -306,41 +296,32 @@ export default function BillingPage() {
                                 </div>
                             </div>
 
-                            {/* ── CTA button ── */}
-                            <button
+                            {/* CTA Button */}
+                            <Button
                                 disabled={isActive || isUpgrading !== null}
                                 onClick={() => handleUpgrade(plan.id)}
-                                className="w-full rounded-full text-[14px] font-semibold transition-opacity hover:opacity-75 active:scale-[0.98] disabled:cursor-default"
-                                style={{
-                                    height: "52px",
-                                    backgroundColor: isActive ? "#333333" : "#111111",
-                                    color: "#ffffff",
-                                    border: "none",
-                                    letterSpacing: "0.01em",
-                                }}
+                                className="w-full rounded-full h-[52px] bg-foreground text-background hover:bg-foreground/80 active:scale-[0.98] disabled:cursor-default"
+                                style={{ letterSpacing: "0.01em" }}
                             >
                                 {isProcessing ? (
-                                    <span className="flex items-center justify-center gap-2">
-                                        <HugeiconsIcon icon={Loading03Icon} className="h-4 w-4 animate-spin" />
+                                    <>
+                                        <HugeiconsIcon icon={Loading03Icon} data-icon="inline-start" className="animate-spin" />
                                         Processing...
-                                    </span>
+                                    </>
                                 ) : isActive ? (
-                                    <span className="flex items-center justify-center gap-2">
-                                        <HugeiconsIcon icon={CheckmarkCircle01Icon} className="h-4 w-4" />
+                                    <>
+                                        <HugeiconsIcon icon={CheckmarkCircle01Icon} data-icon="inline-start" />
                                         Current Plan
-                                    </span>
+                                    </>
                                 ) : (
                                     plan.buttonText
                                 )}
-                            </button>
+                            </Button>
 
-                            {/* ── Features ── */}
+                            {/* Features */}
                             <div className="flex flex-col mt-1">
                                 {plan.prevPlan && (
-                                    <p
-                                        className="text-[12px] mb-3 flex items-center gap-1.5"
-                                        style={{ color: "#888888" }}
-                                    >
+                                    <p className="text-[12px] mb-3 flex items-center gap-1.5 text-muted-foreground">
                                         Everything in {plan.prevPlan}, plus
                                         <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
                                             <path
@@ -357,14 +338,13 @@ export default function BillingPage() {
                                 {plan.features.map((feature, i) => (
                                     <div
                                         key={i}
-                                        className="flex items-center gap-3"
+                                        className="flex items-center gap-3 py-[11px] border-dashed"
                                         style={{
-                                            padding: "11px 0",
-                                            borderBottom: i < plan.features.length - 1 ? "1px dashed #d8d8d8" : "none",
+                                            borderBottom: i < plan.features.length - 1 ? "1px dashed hsl(var(--border))" : "none",
                                         }}
                                     >
-                                        <PhoneSignalIcon className="size-[18px] shrink-0 text-[#333333]" />
-                                        <span className="text-[13px] leading-snug" style={{ color: "#1a1a1a" }}>
+                                        <PhoneSignalIcon className="size-[18px] shrink-0 text-muted-foreground" />
+                                        <span className="text-[13px] leading-snug text-foreground">
                                             {feature}
                                         </span>
                                     </div>
@@ -376,30 +356,21 @@ export default function BillingPage() {
             </div>
 
             {/* Enterprise banner */}
-            <div
-                className="rounded-[20px] p-6 flex flex-col md:flex-row items-center justify-between gap-4 mt-2"
-                style={{ backgroundColor: "#f2f2f2", border: "1px solid #e0e0e0" }}
-            >
-                <div>
-                    <h3 className="text-[15px] font-semibold text-[#111111]">
-                        Enterprise Solutions
-                    </h3>
-                    <p className="text-[13px] mt-0.5" style={{ color: "#888888" }}>
-                        Need bulk licenses for your recruiting team? Let&apos;s talk custom scaling.
-                    </p>
-                </div>
-                <button
-                    className="shrink-0 rounded-full px-7 text-[13px] font-semibold transition-opacity hover:opacity-80"
-                    style={{
-                        height: "44px",
-                        backgroundColor: "#111111",
-                        color: "#ffffff",
-                        border: "none",
-                    }}
-                >
-                    Contact Sales
-                </button>
-            </div>
+            <Card className="rounded-[20px] mt-2">
+                <CardContent className="p-6 flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div>
+                        <h3 className="text-[15px] font-semibold text-foreground">
+                            Enterprise Solutions
+                        </h3>
+                        <p className="text-[13px] mt-0.5 text-muted-foreground">
+                            Need bulk licenses for your recruiting team? Let&apos;s talk custom scaling.
+                        </p>
+                    </div>
+                    <Button className="shrink-0 rounded-full px-7 h-[44px] bg-foreground text-background hover:bg-foreground/80">
+                        Contact Sales
+                    </Button>
+                </CardContent>
+            </Card>
 
         </div>
     );
