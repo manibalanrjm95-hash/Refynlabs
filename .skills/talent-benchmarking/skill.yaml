@@ -1,0 +1,21 @@
+name: talent-benchmarking
+description: >
+  Benchmarks candidates against industry standards, role-specific norms, and
+  enterprise historical data. Provides percentile scoring and market intelligence
+  to contextualize hiring decisions.
+triggers:
+  - "benchmarking"
+  - "industry standards"
+  - "talent benchmark"
+  - "percentile"
+  - "market comparison"
+capabilities:
+  - Compare candidate scores against industry percentile data
+  - Benchmark against enterprise's own historical hire quality
+  - Identify above/below market talent
+  - Generate role-specific benchmark profiles
+  - Track benchmark drift over time
+dependencies:
+  - interview-analytics
+  - candidate-evaluation-engine
+version: "1.0.0"

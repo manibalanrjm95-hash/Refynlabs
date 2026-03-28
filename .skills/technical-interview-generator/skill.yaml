@@ -1,0 +1,21 @@
+name: technical-interview-generator
+description: >
+  Generates technical interview questions for engineering and technical roles in RefynLabs.
+  Covers coding, system design, debugging, and architecture. Adapts to seniority and stack.
+triggers:
+  - "technical interview"
+  - "coding question"
+  - "system design"
+  - "debugging"
+  - "engineering assessment"
+capabilities:
+  - Generate coding questions by language, difficulty, and domain
+  - Build system design prompts scaled to seniority
+  - Score technical answers on correctness, efficiency, and communication
+  - Detect problem-solving approach quality
+  - Generate architecture review questions for senior roles
+dependencies:
+  - interviewer-engine
+  - adaptive-question-strategy
+  - answer-quality-evaluator
+version: "1.0.0"

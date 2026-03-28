@@ -1,0 +1,26 @@
+name: learning-agility-detector
+description: >
+  Detects and scores learning agility signals from interview responses — the candidate's
+  demonstrated ability to learn quickly from experience, apply lessons across domains,
+  and continuously update their mental models. One of the strongest predictors of
+  long-term job performance and adaptability.
+triggers:
+  - "learning agility"
+  - "ability to learn"
+  - "growth mindset"
+  - "learning from failure"
+  - "adapt quickly"
+  - "fast learner"
+  - "learning signals"
+capabilities:
+  - Detect failure-to-learning conversion signals
+  - Identify cross-domain knowledge transfer
+  - Score growth mindset vs fixed mindset patterns
+  - Measure self-awareness about limitations
+  - Detect continuous improvement behaviors
+  - Distinguish genuine learning from performed humility
+dependencies:
+  - answer-quality-evaluator
+  - emotional-intelligence-analyzer
+  - psychometric-analysis
+version: "1.0.0"

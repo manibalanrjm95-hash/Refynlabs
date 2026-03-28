@@ -1,0 +1,24 @@
+name: problem-solving-analyzer
+description: >
+  Analyzes problem-solving approach, style, and quality from candidate answers.
+  Evaluates problem decomposition, hypothesis generation, solution selection criteria,
+  and execution judgment. Distinguishes genuine problem-solvers from candidates
+  who memorize solution patterns.
+triggers:
+  - "problem solving"
+  - "how they approach problems"
+  - "problem decomposition"
+  - "solution approach"
+  - "debugging approach"
+  - "analytical thinking"
+capabilities:
+  - Classify problem-solving style (analytical/intuitive/collaborative/experimental)
+  - Score problem decomposition quality
+  - Evaluate hypothesis generation and testing behavior
+  - Detect pattern-matching vs first-principles reasoning
+  - Assess comfort with ambiguous/ill-defined problems
+  - Measure solution selection rigor
+dependencies:
+  - reasoning-depth-analyzer
+  - answer-quality-evaluator
+version: "1.0.0"

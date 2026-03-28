@@ -1,0 +1,21 @@
+name: candidate-ranking-engine
+description: >
+  Ranks candidates across multiple interview sessions for the same role. Produces
+  a normalized shortlist with relative scoring, percentile positioning, and
+  comparative analysis for enterprise hiring teams.
+triggers:
+  - "rank candidates"
+  - "candidate ranking"
+  - "shortlist"
+  - "candidate comparison"
+  - "top candidates"
+capabilities:
+  - Normalize scores across different interviewers/sessions
+  - Rank candidates by composite score per role
+  - Generate percentile positioning within cohort
+  - Produce ranked shortlist (top N candidates)
+  - Detect score outliers that need review
+dependencies:
+  - candidate-evaluation-engine
+  - bias-mitigation-engine
+version: "1.0.0"

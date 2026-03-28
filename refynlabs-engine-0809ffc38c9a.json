@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "refynlabs-engine",
+  "private_key_id": "0809ffc38c9af8738964f7063782e4deb59a8897",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDBfXmqraGIu+48\nWPM9GllaMZjR0g3ZrxyQdgcJvOWgdRRpOO7PJk569zYGtzBGVMyHS+GHJ2vqGxMK\nGhhI3QZeFVZgHud9jxsVS9n4a5x3FpFNrbZW073kNiwFpNGI9HekVEe0D8z8Mp69\nx8FQCPDNhXt46KJIfI/Qa0cP4Nl3HedzwhzxwJuLpvoZH4ygx/1ef9NEpAGjxMfe\nxpk6hrNRlBHT5f1LoPHyo+e6GvV1kyG5m79jAkjdHxxwE96CbsmiWzubLD5uegvv\nd1WRM8Xr0SgmDVQ2oDamtKJGb8jnGHM3ZR1Rr1SkrJ5ZMWdIMZTKsKGURjHSgxRG\nEiu8UyqPAgMBAAECggEABcqff6pY/REenU39BAtgOO9yBHc3d6QFoZVSdJud7tcM\ne1qG5wTGVDp1VYZ9F5rr/zdGxzohksdi3TvQ51v3utMD8wfcr8jhsV/bTXaeCCM5\nsuj6jGcj6qg95c+H3Js2HTK34f3doQs8S1MD34sKyLBqrvrjPyzrS/x4lsdxzF5a\niaSKhal4kgPmq8d0JFjMOJixO0e/T1gySQWFhiczEyH8+yka3+gEnsg1YIQgMhY/\nDBhC6K9SzZk3vfSbc6ambGdHqBd4RNz8VIifAoZetygd+usQKkx53Uo7XOJ4JZWq\n6acxF8qToIYA7YjwvbOF2lynTrXeaTESJb9sw3bDUQKBgQDlJxuSpq6bHqQOLQGi\npktUnXxFAL+K9oZOpYc22ft9CHmuGrU2WBf3u+s16p6GX4BA0r+zTGZZoadebZHR\n+HYgpRUKUHdEg6VITblBZMjEI2Tn/pgD91ilS+aPs5ftlvU9Hvq4aLgZNnQSXMyI\nHhisrTP3ATUUAtcjo6xfvJ6yGwKBgQDYKMB6G6m2COnGf21LQ9l6zQsZkzq1Y65N\nyPgCxcRzFJjSDOo6xwYSvSZ8hJ5LriKs9uUZUtj7YRjwxtWTxyDkky2aRlYc0zNU\ngXeSWePtrQ0GUBYqac+mShyZCT5SRwzdrdcQvNPbzlfeNzuMmkWe5/AxaHbVeAqC\ntwaIr37QnQKBgQCmxynIOEwIVeqs7pCsIj/dW6lgR0UhDH9/qfWZNFlXDN4Smxmc\nbc0z3q831IR/4+3iQACJrGcpgP/hN/nTSfQfmkaP9TR4xx96WickswdzyRbdymw1\nJsZ7t5wcpmdC4oWmcG+l24FxyDH+U1ABGXZ35q9VbKmG4PJX2/3Ox+bwVQKBgQDB\nVqHiFgAT26ENdEhTe5p4JhH5jCCEwWXUGR8Li8yMii2uIvMWI5GhDSHxWcUkN9q4\nDhUYM2v0XAKsyYuapA8doy60wJihK57LxQkoE9K0cYYm0VciFIYwXDV8BDKD8Rzm\n4mhshhiQj90z2v8eYZZH7Xh/GMrBYJ82D3J+q0moWQKBgDCfp2hObcYuCI5qE0Tk\nLXwhozk7jX/nwvN1xiWW1pcvJj8z6dXIPhIjphnSrGhLgwtJq+sxctm78aRuv0Vf\nu46fG5SlmQ9cKVe9aL50OEebC8l56Dv0MicpFqRO4xtuRWsyW+oD1JF9Okwr8quc\nla3S+i3xWUHjjGfMgQldVtW2\n-----END PRIVATE KEY-----\n",
+  "client_email": "refynlabs-stt-tts@refynlabs-engine.iam.gserviceaccount.com",
+  "client_id": "108762155783930870529",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/refynlabs-stt-tts%40refynlabs-engine.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

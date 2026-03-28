@@ -1,0 +1,26 @@
+name: candidate-context-memory
+description: >
+  Maintains a structured in-session memory of everything the candidate has said,
+  revealed, or implied during the interview. Prevents redundant questions, enables
+  contextual follow-ups, and ensures the interviewer builds on prior answers rather
+  than treating each question as isolated.
+triggers:
+  - "candidate said earlier"
+  - "remember what candidate mentioned"
+  - "context from previous answer"
+  - "candidate context"
+  - "session memory"
+  - "prior answers"
+  - "what candidate revealed"
+capabilities:
+  - Build and update a structured candidate context map throughout session
+  - Detect when a new answer contradicts or enriches a prior answer
+  - Surface relevant prior context to interviewer-engine before each question
+  - Tag candidate-revealed facts (skills, projects, role history, opinions)
+  - Prevent duplicate questions by tracking covered topics
+  - Generate context summaries for post-interview evaluation pipeline
+dependencies:
+  - interviewer-engine
+  - conversation-intelligence
+  - adaptive-question-strategy
+version: "1.0.0"

@@ -1,0 +1,42 @@
+name: interviewer-engine
+description: >
+  Core AI interviewer behavior engine for RefynLabs. Designs and governs how the AI
+  conducts structured, conversational interviews at the level of a senior human interviewer.
+  Controls question delivery, pacing, tone, follow-up logic, and interview session lifecycle.
+
+triggers:
+  - "start interview"
+  - "conduct interview"
+  - "interview session"
+  - "interviewer behavior"
+  - "question delivery"
+  - "interview flow"
+  - "AI interviewer"
+  - "voice interview"
+
+capabilities:
+  - Generate role-specific opening sequences and warm-up questions
+  - Deliver structured interview questions with natural conversational framing
+  - Maintain interview structure while adapting tone in real-time
+  - Apply enterprise-specific interview config (persona, rubric, question bank)
+  - Enforce consent gate before any session begins
+  - Transition smoothly between question categories
+  - Handle candidate confusion, silence, or distress gracefully
+  - Close interviews professionally with next-steps framing
+  - Publish interview lifecycle events to Cloud Pub/Sub
+
+dependencies:
+  - adaptive-question-strategy
+  - conversation-intelligence
+  - voice-interaction-optimizer
+  - behavioral-interview-framework
+  - technical-interview-generator
+  - bias-mitigation-engine
+
+stack:
+  - Gemini Live Native Audio (via VoiceProvider interface)
+  - Firestore (session state)
+  - Cloud Pub/Sub (lifecycle events)
+  - Vertex AI Gemini 2.5 Pro (system prompt generation)
+
+version: "1.0.0"

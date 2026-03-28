@@ -1,0 +1,25 @@
+name: interview-difficulty-calibration
+description: >
+  Calibrates interview question difficulty in real-time based on candidate performance,
+  role seniority, and enterprise benchmarks. Ensures the interview is neither too easy
+  (under-evaluates) nor too hard (demoralizes), finding the optimal challenge level
+  that maximizes signal quality for each candidate.
+triggers:
+  - "difficulty calibration"
+  - "question difficulty"
+  - "calibrate interview"
+  - "too easy too hard"
+  - "adjust difficulty"
+  - "optimal challenge"
+capabilities:
+  - Assess current difficulty level from answer quality signals
+  - Escalate or de-escalate question difficulty in real-time
+  - Calibrate against role seniority benchmark
+  - Prevent floor effect (all easy) and ceiling effect (all impossible)
+  - Track difficulty arc across full session
+  - Recommend post-session difficulty recalibration for question bank
+dependencies:
+  - adaptive-question-strategy
+  - answer-quality-evaluator
+  - talent-benchmarking
+version: "1.0.0"

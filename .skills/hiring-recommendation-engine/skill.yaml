@@ -1,0 +1,22 @@
+name: hiring-recommendation-engine
+description: >
+  Generates structured hire/no-hire recommendations with confidence scores and
+  evidence-backed reasoning. Synthesizes all evaluation signals into a final
+  hiring decision package for enterprise hiring managers.
+triggers:
+  - "hiring recommendation"
+  - "hire decision"
+  - "should we hire"
+  - "hiring decision"
+  - "recommendation engine"
+capabilities:
+  - Generate hire/no-hire/maybe decision with confidence score
+  - Provide evidence-backed reasoning from transcript
+  - Flag when human review is required
+  - Surface top 3 reasons for/against hire
+  - Generate recruiter-ready recommendation summary
+dependencies:
+  - candidate-evaluation-engine
+  - bias-mitigation-engine
+  - candidate-ranking-engine
+version: "1.0.0"

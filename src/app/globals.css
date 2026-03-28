@@ -1,0 +1,206 @@
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+
+    /* Large-surface gradients (light) */
+    --app-gradient: radial-gradient(900px circle at 25% 18%, rgba(232, 80, 2, 0.1) 0%, rgba(193, 8, 1, 0.05) 38%, rgba(255, 255, 255, 0) 68%),
+      radial-gradient(1000px circle at 78% 78%, rgba(241, 96, 1, 0.08) 0%, rgba(255, 255, 255, 0) 60%),
+      radial-gradient(900px circle at 55% 45%, rgba(255, 255, 255, 1) 0%, rgba(252, 250, 248, 1) 55%, rgba(255, 255, 255, 1) 100%);
+  }
+
+  .dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.922 0 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --accent: oklch(0.269 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.556 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.556 0 0);
+
+    /* Branding Multi-Stop Gradient implementation for large surfaces */
+    --app-gradient: linear-gradient(135deg, 
+      rgba(0, 0, 0, 1) 0%, 
+      rgba(193, 8, 1, 0.4) 30%, 
+      rgba(241, 96, 1, 0.2) 60%, 
+      rgba(217, 195, 171, 0.1) 100%),
+      radial-gradient(1200px ellipse at 50% 52%, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 45%, rgba(20, 10, 5, 1) 100%);
+  }
+  .theme {
+    --font-heading: var(--font-sans);
+    --font-sans: var(--font-sans);
+
+  }
+  * {
+    @apply border-border outline-ring/50;
+
+  }
+  body {
+    @apply bg-background text-foreground;
+
+  }
+  html {
+    @apply font-sans;
+
+  }
+
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background-image: var(--app-gradient);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+}
+
+@layer utilities {
+  .bg-refyn-gradient {
+    background-image: var(--app-gradient);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bg-refyn-gradient-fixed {
+    background-image: var(--app-gradient);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+  }
+}
+
+@keyframes blob-morph {
+  0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  25%       { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+  50%       { border-radius: 50% 50% 30% 70% / 30% 60% 40% 70%; }
+  75%       { border-radius: 70% 30% 60% 40% / 40% 30% 70% 60%; }
+}
+
+@keyframes blob-morph-slow {
+  0%, 100% { border-radius: 55% 45% 40% 60% / 55% 40% 60% 45%; }
+  33%       { border-radius: 40% 60% 55% 45% / 45% 55% 45% 55%; }
+  66%       { border-radius: 60% 40% 45% 55% / 60% 45% 55% 40%; }
+}
+
+@keyframes ring-expand {
+  0%   { transform: scale(1); opacity: 0.4; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+@keyframes float-subtle {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-6px); }
+}
+
+/* ── Voice orb animations ─────────────────────────────────────────────────── */
+
+@keyframes voice-idle {
+  0%, 100% { transform: scale(1);    border-radius: 50%; }
+  50%       { transform: scale(1.04); border-radius: 48% 52% 50% 50% / 50% 48% 52% 50%; }
+}
+
+@keyframes voice-listen {
+  0%   { transform: scale(1);    border-radius: 50% 48% 52% 46% / 48% 52% 46% 54%; }
+  25%  { transform: scale(1.03); border-radius: 48% 52% 46% 54% / 52% 46% 54% 48%; }
+  50%  { transform: scale(1);    border-radius: 52% 48% 54% 46% / 46% 54% 48% 52%; }
+  75%  { transform: scale(1.02); border-radius: 46% 54% 48% 52% / 54% 48% 52% 46%; }
+  100% { transform: scale(1);    border-radius: 50% 48% 52% 46% / 48% 52% 46% 54%; }
+}
+
+@keyframes voice-speak {
+  0%   { transform: scale(1.12); border-radius: 50% 46% 54% 48% / 48% 54% 46% 52%; }
+  33%  { transform: scale(1.18); border-radius: 48% 52% 46% 56% / 56% 46% 54% 44%; }
+  66%  { transform: scale(1.14); border-radius: 54% 46% 52% 48% / 44% 56% 44% 56%; }
+  100% { transform: scale(1.12); border-radius: 50% 46% 54% 48% / 48% 54% 46% 52%; }
+}
+
+@keyframes voice-connect {
+  0%, 100% { transform: scale(0.92); opacity: 0.6; }
+  50%       { transform: scale(0.96); opacity: 0.9; }
+}
+
+@keyframes voice-ring {
+  0%   { transform: scale(1);   opacity: 0.5; }
+  100% { transform: scale(1.7); opacity: 0; }
+}

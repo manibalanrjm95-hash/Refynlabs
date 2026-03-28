@@ -1,0 +1,22 @@
+name: recruiter-insights-engine
+description: >
+  Generates actionable insights for hiring managers and recruiters. Surfaces pipeline
+  health, quality-of-hire predictions, interview effectiveness metrics, and
+  AI-generated hiring recommendations.
+triggers:
+  - "recruiter insights"
+  - "hiring manager"
+  - "pipeline health"
+  - "hiring insights"
+  - "recruiter dashboard"
+capabilities:
+  - Generate weekly hiring pipeline summaries
+  - Surface bottlenecks and drop-off points
+  - Predict quality-of-hire from interview signals
+  - Recommend interview process improvements
+  - Alert on pipeline risk (low volume, score clustering)
+dependencies:
+  - interview-analytics
+  - talent-benchmarking
+  - hiring-recommendation-engine
+version: "1.0.0"

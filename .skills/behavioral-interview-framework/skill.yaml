@@ -1,0 +1,29 @@
+name: behavioral-interview-framework
+description: >
+  Implements structured behavioral interview methodologies for RefynLabs. Provides
+  STAR method enforcement, competency-based question banks, leadership evaluation
+  frameworks, and standardized scoring rubrics aligned to enterprise hiring criteria.
+
+triggers:
+  - "behavioral interview"
+  - "STAR method"
+  - "competency based"
+  - "leadership evaluation"
+  - "situational questions"
+  - "behavioral questions"
+  - "structured interview"
+
+capabilities:
+  - Generate STAR-structured behavioral questions by competency
+  - Evaluate answers against STAR completeness criteria
+  - Map competency frameworks (leadership, teamwork, resilience, execution)
+  - Score behavioral answers on depth, specificity, and outcome clarity
+  - Generate follow-ups that probe missing STAR components
+  - Build question banks from job descriptions via Vertex AI
+
+dependencies:
+  - interviewer-engine
+  - answer-quality-evaluator
+  - bias-mitigation-engine
+
+version: "1.0.0"

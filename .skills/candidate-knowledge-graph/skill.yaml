@@ -1,0 +1,24 @@
+name: candidate-knowledge-graph
+description: >
+  Builds and maintains a structured knowledge graph of candidate capabilities, experience,
+  and skills extracted from interview transcripts, resume content, and evaluation signals.
+  Enables sophisticated cross-session candidate profiling and talent pool intelligence.
+triggers:
+  - "candidate knowledge graph"
+  - "candidate profile"
+  - "skill graph"
+  - "talent intelligence"
+  - "candidate history"
+  - "cross-session candidate"
+capabilities:
+  - Build structured knowledge graph from interview transcript
+  - Extract and link skills, experiences, and projects as graph nodes
+  - Track skill proficiency levels with confidence scores
+  - Enable cross-role and cross-session candidate matching
+  - Surface talent pool insights for enterprise HR
+  - Update graph incrementally after each session
+dependencies:
+  - skill-signal-detector
+  - candidate-evaluation-engine
+  - candidate-context-memory
+version: "1.0.0"

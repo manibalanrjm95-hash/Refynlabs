@@ -1,0 +1,21 @@
+name: ux-product-designer
+description: >
+  Designs SaaS UX for RefynLabs using the official design system. All components
+  use dark premium aesthetic, RefynLabs color tokens, Syne + DM Mono typography,
+  shadcn/ui, and TailwindCSS. Covers dashboard layouts, analytics UI, and interview flows.
+triggers:
+  - "design component"
+  - "UI design"
+  - "dashboard layout"
+  - "UX design"
+  - "design system"
+  - "component design"
+capabilities:
+  - Design and code RefynLabs UI components using design tokens
+  - Create dashboard layouts with glass morphism cards
+  - Build interview workflow UI (consent screen, live session, report)
+  - Design analytics visualizations using refyn color tokens
+  - Ensure accessibility and responsive layout compliance
+dependencies:
+  - frontend-architect
+version: "1.0.0"

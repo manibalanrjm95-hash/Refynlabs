@@ -1,0 +1,26 @@
+name: skill-orchestration-optimizer
+description: >
+  Optimizes how skills are orchestrated in the RefynLabs pipeline — identifying
+  redundant skill calls, parallel execution opportunities, caching strategies,
+  and skill dependency chains that can be streamlined. Reduces end-to-end evaluation
+  latency without sacrificing output quality.
+triggers:
+  - "orchestration optimization"
+  - "skill performance"
+  - "reduce latency"
+  - "skill pipeline"
+  - "optimize pipeline"
+  - "skill dependencies"
+  - "parallel execution"
+capabilities:
+  - Analyze skill dependency graphs for parallelization opportunities
+  - Detect redundant skill invocations
+  - Design skill result caching strategies
+  - Optimize Cloud Pub/Sub event topology
+  - Generate optimized orchestration blueprints
+  - Monitor skill call patterns for drift
+dependencies:
+  - ai-agent-architect
+  - agent-performance-monitor
+  - refynlabs-ai-orchestrator
+version: "1.0.0"

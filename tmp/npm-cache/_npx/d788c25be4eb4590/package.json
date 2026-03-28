@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "assistant-ui": "^0.0.86"
+  },
+  "_npx": {
+    "packages": [
+      "assistant-ui"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+name: psychometric-analysis
+description: >
+  Evaluates psychological traits and cognitive patterns from interview responses.
+  Assesses leadership potential, learning agility, problem-solving style, and
+  cultural fit indicators — without bias or prohibited profiling.
+triggers:
+  - "psychometric"
+  - "personality traits"
+  - "leadership potential"
+  - "learning agility"
+  - "cognitive patterns"
+capabilities:
+  - Assess leadership potential from behavioral signals
+  - Measure learning agility indicators
+  - Identify problem-solving cognitive style
+  - Detect growth mindset vs fixed mindset patterns
+  - Score cultural alignment against enterprise values
+dependencies:
+  - answer-quality-evaluator
+  - bias-mitigation-engine
+version: "1.0.0"

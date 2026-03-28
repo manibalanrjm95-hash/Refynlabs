@@ -1,0 +1,20 @@
+name: conversation-intelligence
+description: >
+  Improves interview conversation quality by detecting weak answers, generating
+  contextual follow-up questions, and maintaining natural interview flow and structure.
+triggers:
+  - "follow-up question"
+  - "weak answer"
+  - "conversation flow"
+  - "interview quality"
+  - "probe deeper"
+capabilities:
+  - Detect vague, incomplete, or evasive answers
+  - Generate contextually relevant follow-up questions
+  - Maintain interview structure while enabling natural conversation
+  - Identify when to probe vs move on
+  - Prevent interview fatigue through pacing management
+dependencies:
+  - answer-quality-evaluator
+  - emotional-intelligence-analyzer
+version: "1.0.0"

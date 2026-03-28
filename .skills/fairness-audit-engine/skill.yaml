@@ -1,0 +1,26 @@
+name: fairness-audit-engine
+description: >
+  Conducts systematic fairness audits across the RefynLabs interview and evaluation
+  pipeline. Detects disparate impact patterns, monitors question fairness by demographic
+  proxy, audits score distributions, and generates compliance-grade fairness reports
+  for enterprise legal and HR teams.
+triggers:
+  - "fairness audit"
+  - "disparate impact"
+  - "equity analysis"
+  - "DEI compliance"
+  - "score distribution"
+  - "demographic analysis"
+  - "fairness report"
+capabilities:
+  - Detect disparate impact in score distributions
+  - Audit question sets for unintentional demographic bias
+  - Monitor time-based fairness (session duration vs score correlation)
+  - Generate compliance-grade fairness reports
+  - Flag enterprise cohorts with statistically significant bias patterns
+  - Recommend rubric and question adjustments to improve fairness
+dependencies:
+  - bias-mitigation-engine
+  - interview-analytics
+  - interview-data-quality-monitor
+version: "1.0.0"

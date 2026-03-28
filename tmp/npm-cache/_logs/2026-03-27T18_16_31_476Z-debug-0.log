@@ -1,0 +1,35 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\AntiGravity\Refynlabs\.npmrc
+5 silly config load:file:C:\Users\manib\.npmrc
+6 silly config load:file:C:\Users\manib\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install @ai-sdk/google
+8 verbose argv "install" "--no-audit" "--no-fund" "@ai-sdk/google"
+9 verbose logfile logs-max:10 dir:C:\AntiGravity\Refynlabs\tmp\npm-cache\_logs\2026-03-27T18_16_31_476Z-
+10 verbose logfile C:\AntiGravity\Refynlabs\tmp\npm-cache\_logs\2026-03-27T18_16_31_476Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest @ai-sdk/google@*
+16 silly packumentCache full:https://registry.npmjs.org/@ai-sdk%2fgoogle cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/@ai-sdk%2fgoogle 617ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/@ai-sdk%2fgoogle set size:undefined disposed:false
+19 silly fetch manifest zod@^3.25.76 || ^4.1.8
+20 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+21 http cache https://registry.npmjs.org/zod 32ms (cache hit)
+22 silly packumentCache full:https://registry.npmjs.org/zod set size:3489329 disposed:false
+23 silly placeDep ROOT @ai-sdk/google@3.0.53 OK for: refynlabs@0.1.0 want: *
+24 silly reify moves {}
+25 http cache @ai-sdk/google@https://registry.npmjs.org/@ai-sdk/google/-/google-3.0.53.tgz 0ms (cache hit)
+26 silly tarball no local data for @ai-sdk/google@https://registry.npmjs.org/@ai-sdk/google/-/google-3.0.53.tgz. Extracting by manifest.
+27 http fetch GET 200 https://registry.npmjs.org/@ai-sdk/google/-/google-3.0.53.tgz 523ms (cache miss)
+28 silly ADD node_modules/@ai-sdk/google
+29 verbose cwd C:\AntiGravity\Refynlabs
+30 verbose os Windows_NT 10.0.26200
+31 verbose node v24.14.0
+32 verbose npm  v11.9.0
+33 verbose exit 0
+34 info ok

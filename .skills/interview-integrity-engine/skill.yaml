@@ -1,0 +1,26 @@
+name: interview-integrity-engine
+description: >
+  Monitors interview sessions for integrity risks — including answer inconsistencies,
+  coaching detection, AI-generated response patterns, unusual answer timing, and
+  candidate impersonation signals. Flags risks for human review without penalizing
+  candidates based on unverified suspicion.
+triggers:
+  - "interview integrity"
+  - "cheating detection"
+  - "inconsistency"
+  - "suspicious answers"
+  - "coaching detection"
+  - "impersonation"
+  - "answer authenticity"
+capabilities:
+  - Detect answer inconsistencies across session
+  - Identify AI-generated or heavily coached response patterns
+  - Flag unusual response timing patterns
+  - Detect impersonation signals (knowledge inconsistency with resume)
+  - Generate integrity risk scores with confidence levels
+  - Escalate high-risk sessions for human review
+dependencies:
+  - candidate-context-memory
+  - answer-quality-evaluator
+  - interview-session-manager
+version: "1.0.0"

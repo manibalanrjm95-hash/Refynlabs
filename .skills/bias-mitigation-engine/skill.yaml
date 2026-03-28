@@ -1,0 +1,19 @@
+name: bias-mitigation-engine
+description: >
+  Ensures fair, bias-free candidate evaluation across all RefynLabs scoring pipelines.
+  Detects and corrects bias patterns in AI-generated scores and enforces standardized
+  evaluation criteria aligned to legal compliance requirements.
+triggers:
+  - "bias detection"
+  - "fair evaluation"
+  - "bias mitigation"
+  - "standardized scoring"
+  - "fairness audit"
+capabilities:
+  - Detect demographic bias signals in scoring patterns
+  - Enforce standardized rubric-based scoring
+  - Flag prohibited topic mentions in transcripts
+  - Audit score distributions across candidate cohorts
+  - Generate bias risk reports for enterprise compliance
+dependencies: []
+version: "1.0.0"

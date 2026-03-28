@@ -1,0 +1,25 @@
+name: agent-performance-monitor
+description: >
+  Monitors the performance, health, latency, and output quality of all AI agents
+  in the RefynLabs pipeline. Detects degradation, latency spikes, quality drops,
+  and agent failures — enabling proactive intervention before hiring decisions
+  are impacted.
+triggers:
+  - "agent performance"
+  - "agent health"
+  - "agent monitoring"
+  - "pipeline latency"
+  - "agent degradation"
+  - "AI quality"
+  - "model performance"
+capabilities:
+  - Monitor per-agent latency and throughput metrics
+  - Detect agent output quality degradation
+  - Track model performance across Vertex AI calls
+  - Alert on SLA breaches in scoring pipeline
+  - Generate agent performance dashboards
+  - Recommend agent configuration tuning
+dependencies:
+  - ai-agent-architect
+  - interview-data-quality-monitor
+version: "1.0.0"

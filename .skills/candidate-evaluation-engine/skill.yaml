@@ -1,0 +1,25 @@
+name: candidate-evaluation-engine
+description: >
+  Core candidate performance evaluation engine. Aggregates signals from all interview
+  skills to produce competency scores, communication scores, SWOT analysis, and
+  hiring-ready structured evaluation outputs.
+triggers:
+  - "evaluate candidate"
+  - "candidate scores"
+  - "performance evaluation"
+  - "competency scores"
+  - "interview evaluation"
+capabilities:
+  - Aggregate scores from all evaluation dimensions
+  - Generate per-dimension competency scores (0-100)
+  - Produce communication effectiveness score
+  - Generate SWOT analysis from transcript
+  - Tag red flags with evidence
+  - Calculate overall candidate score with confidence interval
+dependencies:
+  - answer-quality-evaluator
+  - emotional-intelligence-analyzer
+  - skill-signal-detector
+  - psychometric-analysis
+  - bias-mitigation-engine
+version: "1.0.0"

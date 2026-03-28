@@ -1,0 +1,27 @@
+name: probing-question-generator
+description: >
+  Generates targeted probing questions that extract deeper signal from candidate answers.
+  Goes beyond surface-level follow-ups to challenge assumptions, test reasoning depth,
+  expose gaps between claimed and demonstrated competency, and reveal how candidates
+  think under pressure.
+triggers:
+  - "probe deeper"
+  - "probing question"
+  - "challenge the answer"
+  - "test reasoning"
+  - "dig deeper"
+  - "surface-level answer"
+  - "expose assumption"
+capabilities:
+  - Generate assumption-challenging probes
+  - Create counterfactual scenario questions
+  - Build "what if it went wrong" stress tests
+  - Generate specificity probes (force move from general to concrete)
+  - Create devil's advocate challenges to stated positions
+  - Calibrate probe aggression to candidate stress level
+dependencies:
+  - conversation-intelligence
+  - answer-quality-evaluator
+  - emotional-intelligence-analyzer
+  - candidate-context-memory
+version: "1.0.0"

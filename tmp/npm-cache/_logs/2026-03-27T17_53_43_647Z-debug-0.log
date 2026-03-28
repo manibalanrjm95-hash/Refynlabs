@@ -1,0 +1,25 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\AntiGravity\Refynlabs\.npmrc
+5 silly config load:file:C:\Users\manib\.npmrc
+6 silly config load:file:C:\Users\manib\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm exec assistant-ui init --yes
+8 verbose argv "exec" "--" "assistant-ui" "init" "--yes"
+9 verbose logfile logs-max:10 dir:C:\AntiGravity\Refynlabs\tmp\npm-cache\_logs\2026-03-27T17_53_43_647Z-
+10 verbose logfile C:\AntiGravity\Refynlabs\tmp\npm-cache\_logs\2026-03-27T17_53_43_647Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 http fetch GET https://registry.npmjs.org/assistant-ui attempt 1 failed with EACCES
+14 http fetch GET https://registry.npmjs.org/assistant-ui attempt 2 failed with EACCES
+15 http fetch GET https://registry.npmjs.org/assistant-ui attempt 3 failed with EACCES
+16 http fetch GET 200 https://registry.npmjs.org/assistant-ui 70119ms (cache stale)
+17 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+18 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+19 verbose cwd C:\AntiGravity\Refynlabs
+20 verbose os Windows_NT 10.0.26200
+21 verbose node v24.14.0
+22 verbose npm  v11.9.0
+23 verbose exit 0
+24 info ok

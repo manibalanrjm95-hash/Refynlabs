@@ -1,0 +1,21 @@
+name: ai-agent-architect
+description: >
+  Designs multi-agent orchestration pipelines for RefynLabs. Covers intent detection,
+  agent routing, pipeline sequencing, error recovery, and Pub/Sub event architecture
+  for the interview intelligence system.
+triggers:
+  - "agent architecture"
+  - "agent pipeline"
+  - "orchestration"
+  - "multi-agent"
+  - "agent design"
+capabilities:
+  - Design multi-agent interview processing pipelines
+  - Define agent communication contracts and interfaces
+  - Build error recovery and fallback strategies
+  - Design Pub/Sub event topology for agent coordination
+  - Optimize agent latency in real-time interview contexts
+dependencies:
+  - interviewer-engine
+  - candidate-evaluation-engine
+version: "1.0.0"

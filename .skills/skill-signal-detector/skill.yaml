@@ -1,0 +1,19 @@
+name: skill-signal-detector
+description: >
+  Extracts explicit and implicit skill signals from interview responses and resume
+  content. Maps detected skills to role requirements and generates fit scores.
+triggers:
+  - "skill signals"
+  - "skill detection"
+  - "skill extraction"
+  - "competency signals"
+  - "skill gap"
+capabilities:
+  - Extract named skills from transcript text
+  - Detect implied skills from behavioral examples
+  - Map skills to job description requirements
+  - Calculate skill match percentage
+  - Identify critical skill gaps
+dependencies:
+  - answer-quality-evaluator
+version: "1.0.0"

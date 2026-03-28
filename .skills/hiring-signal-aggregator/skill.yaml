@@ -1,0 +1,28 @@
+name: hiring-signal-aggregator
+description: >
+  Aggregates all hiring signals from across the interview pipeline into a single,
+  weighted, evidence-rich hiring signal bundle. Synthesizes voice, behavioral,
+  technical, psychometric, and contextual signals into a coherent picture for
+  the hiring recommendation engine.
+triggers:
+  - "aggregate signals"
+  - "hiring signals"
+  - "signal synthesis"
+  - "combine evaluation"
+  - "signal aggregation"
+  - "evaluation synthesis"
+capabilities:
+  - Aggregate signals from all evaluation skill outputs
+  - Apply enterprise-configured signal weights
+  - Detect signal conflicts and resolve or flag them
+  - Generate signal confidence intervals
+  - Surface strongest positive and negative signals
+  - Produce aggregated signal bundle for hiring-recommendation-engine
+dependencies:
+  - candidate-evaluation-engine
+  - reasoning-depth-analyzer
+  - problem-solving-analyzer
+  - learning-agility-detector
+  - emotional-intelligence-analyzer
+  - skill-signal-detector
+version: "1.0.0"

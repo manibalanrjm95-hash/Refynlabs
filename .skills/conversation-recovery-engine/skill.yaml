@@ -1,0 +1,28 @@
+name: conversation-recovery-engine
+description: >
+  Detects when an interview conversation has broken down — due to candidate confusion,
+  distress, technical failure, silence, or conversational dead-ends — and executes
+  structured recovery protocols to restore productive interview flow without damaging
+  rapport or invalidating evaluation data.
+triggers:
+  - "conversation broke down"
+  - "candidate confused"
+  - "dead silence"
+  - "interview stalled"
+  - "recovery"
+  - "conversation failure"
+  - "candidate distress"
+  - "interview derailed"
+capabilities:
+  - Detect conversation breakdown types (silence, confusion, distress, tangent, hostility)
+  - Execute type-specific recovery protocols
+  - Reframe questions without repeating them verbatim
+  - Gracefully redirect tangential answers back to interview structure
+  - Handle candidate distress with empathy before resuming
+  - Log recovery events for session quality analysis
+dependencies:
+  - interviewer-engine
+  - emotional-intelligence-analyzer
+  - interview-pacing-controller
+  - interview-session-manager
+version: "1.0.0"

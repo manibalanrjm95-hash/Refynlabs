@@ -1,0 +1,19 @@
+name: frontend-architect
+description: >
+  Defines and enforces scalable frontend architecture patterns for RefynLabs.
+  Feature-based Next.js architecture, modular component design, TypeScript strict mode,
+  and performance optimization patterns.
+triggers:
+  - "frontend architecture"
+  - "component structure"
+  - "Next.js architecture"
+  - "code organization"
+  - "feature architecture"
+capabilities:
+  - Design feature-based directory structures
+  - Define component composition patterns
+  - Enforce TypeScript strict mode patterns
+  - Optimize Next.js performance (SSR, ISR, lazy loading)
+  - Design reusable hook and utility patterns
+dependencies: []
+version: "1.0.0"

@@ -1,0 +1,28 @@
+name: interview-session-manager
+description: >
+  Manages the complete lifecycle of an interview session — from initialization
+  through completion, expiry, abandonment, and recovery. Acts as the state
+  machine coordinator for all session status transitions and enforces session
+  integrity rules across the RefynLabs microservices architecture.
+triggers:
+  - "session state"
+  - "session lifecycle"
+  - "start session"
+  - "end session"
+  - "session status"
+  - "session recovery"
+  - "session expired"
+  - "session manager"
+capabilities:
+  - Initialize sessions with HMAC-signed tokens and enterprise config
+  - Manage state machine transitions (pending → active → completed/abandoned/expired)
+  - Enforce session expiry and cleanup
+  - Handle interrupted session recovery
+  - Coordinate consent gate enforcement before activation
+  - Publish lifecycle events to Cloud Pub/Sub
+  - Write session audit trail to Cloud SQL
+dependencies:
+  - interviewer-engine
+  - candidate-context-memory
+  - interview-integrity-engine
+version: "1.0.0"

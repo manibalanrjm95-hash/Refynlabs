@@ -1,0 +1,25 @@
+name: reasoning-depth-analyzer
+description: >
+  Analyzes the depth, structure, and quality of reasoning demonstrated in candidate
+  answers. Goes beyond surface answer quality to evaluate HOW candidates think —
+  their causal reasoning, systems thinking, trade-off awareness, and ability to
+  handle complexity and nuance.
+triggers:
+  - "reasoning quality"
+  - "how they think"
+  - "reasoning depth"
+  - "logic analysis"
+  - "causal reasoning"
+  - "systems thinking"
+  - "reasoning assessment"
+capabilities:
+  - Score reasoning depth on 5-level taxonomy
+  - Detect causal reasoning chains vs correlation conflation
+  - Identify systems thinking signals
+  - Evaluate trade-off awareness in decisions described
+  - Detect first-principles vs pattern-matching reasoning styles
+  - Flag shallow reasoning masquerading as depth
+dependencies:
+  - answer-quality-evaluator
+  - problem-solving-analyzer
+version: "1.0.0"

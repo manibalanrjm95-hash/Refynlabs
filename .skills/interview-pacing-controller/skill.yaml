@@ -1,0 +1,26 @@
+name: interview-pacing-controller
+description: >
+  Controls the temporal pacing of interviews — managing time allocation per question,
+  ensuring all required competency areas are covered within the session window,
+  and dynamically adjusting the interview schedule when time is running short
+  or when a candidate needs more time on a critical area.
+triggers:
+  - "interview pacing"
+  - "time management"
+  - "running out of time"
+  - "time allocation"
+  - "interview timing"
+  - "pace control"
+  - "session time"
+capabilities:
+  - Track time spent per question and competency area
+  - Alert when session is behind schedule
+  - Dynamically reprioritize remaining questions when time is short
+  - Ensure closing sequence always gets 2 minutes
+  - Prevent over-indexing on any single topic
+  - Generate pacing reports for session quality analysis
+dependencies:
+  - interview-session-manager
+  - adaptive-question-strategy
+  - candidate-context-memory
+version: "1.0.0"

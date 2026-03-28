@@ -1,0 +1,1 @@
+// Supabase middleware logic removed.

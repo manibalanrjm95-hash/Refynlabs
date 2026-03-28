@@ -1,0 +1,20 @@
+name: voice-interaction-optimizer
+description: >
+  Optimizes voice-based interview interactions for RefynLabs. Controls pacing,
+  interruption handling, audio quality adaptation, and conversational tone for
+  Gemini Live Native Audio sessions.
+triggers:
+  - "voice interview"
+  - "audio pacing"
+  - "interruption handling"
+  - "voice optimization"
+  - "conversational tone"
+capabilities:
+  - Manage natural speech pacing and pause handling
+  - Handle barge-in and interruption gracefully
+  - Adapt speaking tempo to candidate's communication pace
+  - Optimize turn-taking in voice conversations
+  - Handle audio quality degradation scenarios
+dependencies:
+  - interviewer-engine
+version: "1.0.0"

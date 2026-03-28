@@ -1,0 +1,19 @@
+name: answer-quality-evaluator
+description: >
+  Evaluates the depth, clarity, and quality of candidate answers in real-time and
+  post-interview. Scores reasoning quality, specificity, structure, and completeness.
+triggers:
+  - "evaluate answer"
+  - "answer quality"
+  - "score response"
+  - "answer depth"
+  - "response evaluation"
+capabilities:
+  - Score answer reasoning quality (0-100)
+  - Assess clarity and communication effectiveness
+  - Detect completeness gaps (missing context, outcomes, specifics)
+  - Identify red flag language patterns
+  - Generate quality signals for adaptive-question-strategy
+dependencies:
+  - bias-mitigation-engine
+version: "1.0.0"

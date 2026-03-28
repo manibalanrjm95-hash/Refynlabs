@@ -1,0 +1,27 @@
+name: recruiter-decision-support
+description: >
+  Provides active decision support to recruiters and hiring managers throughout
+  the hiring process. Surfaces relevant context, flags risks, answers hiring-related
+  questions, and provides evidence-based recommendations — acting as an always-available
+  AI hiring advisor embedded in the RefynLabs workflow.
+triggers:
+  - "should I hire"
+  - "hiring advice"
+  - "decision support"
+  - "recruiter help"
+  - "hiring question"
+  - "advance candidate"
+  - "what do you think"
+capabilities:
+  - Answer recruiter questions about specific candidates with evidence
+  - Recommend next steps in hiring process
+  - Surface relevant benchmark comparisons on demand
+  - Flag risks the recruiter may not have noticed
+  - Explain AI scores in plain language
+  - Suggest interview questions for human follow-up rounds
+dependencies:
+  - hiring-recommendation-engine
+  - interview-comparison-engine
+  - candidate-knowledge-graph
+  - recruiter-insights-engine
+version: "1.0.0"

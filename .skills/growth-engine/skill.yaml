@@ -1,0 +1,21 @@
+name: growth-engine
+description: >
+  Suggests product-led growth strategies for RefynLabs. Covers enterprise sales
+  motion, PLG flywheels, activation metrics, expansion revenue, and SaaS growth
+  levers specific to the HR tech market.
+triggers:
+  - "growth strategy"
+  - "product led growth"
+  - "PLG"
+  - "activation"
+  - "expansion revenue"
+  - "GTM"
+capabilities:
+  - Design PLG activation flows for enterprise HR teams
+  - Identify viral/referral mechanics within hiring workflows
+  - Define key activation, retention, and expansion metrics
+  - Suggest enterprise sales-assist touchpoints
+  - Map candidate experience to enterprise brand value
+dependencies:
+  - product-strategy-engine
+version: "1.0.0"

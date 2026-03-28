@@ -1,0 +1,26 @@
+name: interview-data-quality-monitor
+description: >
+  Monitors the quality, completeness, and reliability of data flowing through the
+  RefynLabs interview pipeline. Detects data anomalies, incomplete evaluations,
+  corrupted transcripts, scoring inconsistencies, and question bank degradation
+  before they affect hiring decisions.
+triggers:
+  - "data quality"
+  - "data monitor"
+  - "incomplete evaluation"
+  - "corrupted data"
+  - "pipeline health"
+  - "data anomaly"
+  - "transcript quality"
+capabilities:
+  - Monitor transcript completeness and quality
+  - Detect scoring anomalies and outliers
+  - Flag incomplete evaluation pipelines
+  - Monitor question bank signal degradation
+  - Audit Firestore data consistency
+  - Generate data quality reports
+dependencies:
+  - interview-session-manager
+  - candidate-evaluation-engine
+  - interview-analytics
+version: "1.0.0"

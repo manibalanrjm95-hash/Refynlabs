@@ -1,0 +1,21 @@
+name: adaptive-question-strategy
+description: >
+  Dynamically determines the next interview question based on candidate performance signals.
+  Adjusts difficulty, depth, and category in real-time during the interview session.
+triggers:
+  - "next question"
+  - "adapt question"
+  - "question strategy"
+  - "dynamic questioning"
+  - "question selection"
+capabilities:
+  - Score current answer quality in real-time
+  - Select follow-up vs next question based on answer completeness
+  - Escalate/de-escalate difficulty based on candidate performance
+  - Ensure all required competencies are covered before session ends
+  - Flag if critical areas are not explored
+dependencies:
+  - interviewer-engine
+  - answer-quality-evaluator
+  - conversation-intelligence
+version: "1.0.0"

@@ -1,0 +1,28 @@
+name: refynlabs-ai-orchestrator
+description: >
+  Master orchestration skill for RefynLabs AI Interview Intelligence Platform.
+  Understands user requests, activates the correct skill chain, coordinates
+  outputs across all 23 skills, and produces complete solutions aligned to the
+  RefynLabs architecture, design system, and compliance requirements.
+  READ THIS SKILL FIRST for any RefynLabs task — it will direct you to the right sub-skills.
+
+triggers:
+  - "RefynLabs"
+  - "build feature"
+  - "interview platform"
+  - "AI interviewer"
+  - "candidate evaluation"
+  - "hiring intelligence"
+  - "any RefynLabs task"
+
+capabilities:
+  - Classify incoming request by domain and activate correct skill chain
+  - Coordinate multi-skill workflows (interview → evaluation → reporting)
+  - Enforce RefynLabs architecture patterns across all outputs
+  - Ensure consent, compliance, and multi-tenant requirements are met
+  - Produce build packages in the correct 4-prompt format
+
+dependencies:
+  - All 23 RefynLabs skills
+
+version: "2.0.0"

@@ -1,0 +1,444 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\AntiGravity\Refynlabs\.npmrc
+5 silly config load:file:C:\Users\manib\.npmrc
+6 silly config load:file:C:\Users\manib\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install @assistant-ui/react @assistant-ui/react-ai-sdk @assistant-ui/react-markdown ai zustand remark-gfm @ai-sdk/google
+8 verbose argv "install" "@assistant-ui/react" "@assistant-ui/react-ai-sdk" "@assistant-ui/react-markdown" "ai" "zustand" "remark-gfm" "@ai-sdk/google"
+9 verbose logfile logs-max:10 dir:C:\AntiGravity\Refynlabs\tmp\npm-cache\_logs\2026-03-27T18_09_11_711Z-
+10 verbose logfile C:\AntiGravity\Refynlabs\tmp\npm-cache\_logs\2026-03-27T18_09_11_711Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest @assistant-ui/react@*
+16 silly packumentCache full:https://registry.npmjs.org/@assistant-ui%2freact cache-miss
+17 http fetch GET https://registry.npmjs.org/@assistant-ui%2freact attempt 1 failed with EACCES
+18 http fetch GET https://registry.npmjs.org/@assistant-ui%2freact attempt 2 failed with EACCES
+19 http fetch GET https://registry.npmjs.org/@assistant-ui%2freact attempt 3 failed with EACCES
+20 silly fetch manifest @assistant-ui/react-ai-sdk@*
+21 silly packumentCache full:https://registry.npmjs.org/@assistant-ui%2freact-ai-sdk cache-miss
+22 http fetch GET https://registry.npmjs.org/@assistant-ui%2freact-ai-sdk attempt 1 failed with EACCES
+23 http fetch GET https://registry.npmjs.org/@assistant-ui%2freact-ai-sdk attempt 2 failed with EACCES
+24 http fetch GET https://registry.npmjs.org/@assistant-ui%2freact-ai-sdk attempt 3 failed with EACCES
+25 silly fetch manifest @assistant-ui/react-markdown@*
+26 silly packumentCache full:https://registry.npmjs.org/@assistant-ui%2freact-markdown cache-miss
+27 http fetch GET https://registry.npmjs.org/@assistant-ui%2freact-markdown attempt 1 failed with EACCES
+28 http fetch GET https://registry.npmjs.org/@assistant-ui%2freact-markdown attempt 2 failed with EACCES
+29 http fetch GET https://registry.npmjs.org/@assistant-ui%2freact-markdown attempt 3 failed with EACCES
+30 silly fetch manifest ai@*
+31 silly packumentCache full:https://registry.npmjs.org/ai cache-miss
+32 http fetch GET https://registry.npmjs.org/ai attempt 1 failed with EACCES
+33 http fetch GET https://registry.npmjs.org/ai attempt 2 failed with EACCES
+34 http fetch GET https://registry.npmjs.org/ai attempt 3 failed with EACCES
+35 silly fetch manifest zustand@*
+36 silly packumentCache full:https://registry.npmjs.org/zustand cache-miss
+37 http fetch GET https://registry.npmjs.org/zustand attempt 1 failed with EACCES
+38 http fetch GET https://registry.npmjs.org/zustand attempt 2 failed with EACCES
+39 http fetch GET https://registry.npmjs.org/zustand attempt 3 failed with EACCES
+40 silly fetch manifest remark-gfm@*
+41 silly packumentCache full:https://registry.npmjs.org/remark-gfm cache-miss
+42 http cache https://registry.npmjs.org/remark-gfm 44ms (cache hit)
+43 silly packumentCache full:https://registry.npmjs.org/remark-gfm set size:38012 disposed:false
+44 silly fetch manifest @ai-sdk/google@*
+45 silly packumentCache full:https://registry.npmjs.org/@ai-sdk%2fgoogle cache-miss
+46 http fetch GET https://registry.npmjs.org/@ai-sdk%2fgoogle attempt 1 failed with EACCES
+47 http fetch GET https://registry.npmjs.org/@ai-sdk%2fgoogle attempt 2 failed with EACCES
+48 http fetch GET https://registry.npmjs.org/@ai-sdk%2fgoogle attempt 3 failed with EACCES
+49 silly placeDep ROOT @ai-sdk/google@ OK for: refynlabs@0.1.0 want: *
+50 silly placeDep ROOT @assistant-ui/react@ OK for: refynlabs@0.1.0 want: *
+51 silly placeDep ROOT @assistant-ui/react-ai-sdk@ OK for: refynlabs@0.1.0 want: *
+52 silly placeDep ROOT @assistant-ui/react-markdown@ OK for: refynlabs@0.1.0 want: *
+53 silly placeDep ROOT ai@ OK for: refynlabs@0.1.0 want: *
+54 silly placeDep ROOT remark-gfm@4.0.1 OK for: refynlabs@0.1.0 want: *
+55 silly placeDep ROOT zustand@ OK for: refynlabs@0.1.0 want: *
+56 silly fetch manifest @types/mdast@^4.0.0
+57 silly packumentCache full:https://registry.npmjs.org/@types%2fmdast cache-miss
+58 silly fetch manifest mdast-util-gfm@^3.0.0
+59 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm cache-miss
+60 silly fetch manifest micromark-extension-gfm@^3.0.0
+61 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm cache-miss
+62 silly fetch manifest remark-parse@^11.0.0
+63 silly packumentCache full:https://registry.npmjs.org/remark-parse cache-miss
+64 silly fetch manifest remark-stringify@^11.0.0
+65 silly packumentCache full:https://registry.npmjs.org/remark-stringify cache-miss
+66 silly fetch manifest unified@^11.0.0
+67 silly packumentCache full:https://registry.npmjs.org/unified cache-miss
+68 http cache https://registry.npmjs.org/remark-parse 28ms (cache hit)
+69 silly packumentCache full:https://registry.npmjs.org/remark-parse set size:109831 disposed:false
+70 http cache https://registry.npmjs.org/@types%2fmdast 39ms (cache hit)
+71 silly packumentCache full:https://registry.npmjs.org/@types%2fmdast set size:47479 disposed:false
+72 http cache https://registry.npmjs.org/micromark-extension-gfm 40ms (cache hit)
+73 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm set size:59806 disposed:false
+74 http cache https://registry.npmjs.org/mdast-util-gfm 44ms (cache hit)
+75 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm set size:50589 disposed:false
+76 http cache https://registry.npmjs.org/remark-stringify 44ms (cache hit)
+77 silly packumentCache full:https://registry.npmjs.org/remark-stringify set size:118222 disposed:false
+78 http cache https://registry.npmjs.org/unified 49ms (cache hit)
+79 silly packumentCache full:https://registry.npmjs.org/unified set size:321787 disposed:false
+80 silly placeDep ROOT @types/mdast@4.0.4 OK for: remark-gfm@4.0.1 want: ^4.0.0
+81 silly placeDep ROOT mdast-util-gfm@3.1.0 OK for: remark-gfm@4.0.1 want: ^3.0.0
+82 silly placeDep ROOT micromark-extension-gfm@3.0.0 OK for: remark-gfm@4.0.1 want: ^3.0.0
+83 silly placeDep ROOT remark-parse@11.0.0 OK for: remark-gfm@4.0.1 want: ^11.0.0
+84 silly placeDep ROOT remark-stringify@11.0.0 OK for: remark-gfm@4.0.1 want: ^11.0.0
+85 silly placeDep ROOT unified@11.0.5 OK for: remark-gfm@4.0.1 want: ^11.0.0
+86 silly fetch manifest @types/unist@*
+87 silly packumentCache full:https://registry.npmjs.org/@types%2funist cache-miss
+88 silly fetch manifest mdast-util-from-markdown@^2.0.0
+89 silly packumentCache full:https://registry.npmjs.org/mdast-util-from-markdown cache-miss
+90 silly fetch manifest mdast-util-gfm-autolink-literal@^2.0.0
+91 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-autolink-literal cache-miss
+92 silly fetch manifest mdast-util-gfm-footnote@^2.0.0
+93 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-footnote cache-miss
+94 silly fetch manifest mdast-util-gfm-strikethrough@^2.0.0
+95 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-strikethrough cache-miss
+96 silly fetch manifest mdast-util-gfm-table@^2.0.0
+97 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-table cache-miss
+98 silly fetch manifest mdast-util-gfm-task-list-item@^2.0.0
+99 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-task-list-item cache-miss
+100 silly fetch manifest mdast-util-to-markdown@^2.0.0
+101 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown cache-miss
+102 silly fetch manifest micromark-extension-gfm-autolink-literal@^2.0.0
+103 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-autolink-literal cache-miss
+104 silly fetch manifest micromark-extension-gfm-footnote@^2.0.0
+105 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-footnote cache-miss
+106 silly fetch manifest micromark-extension-gfm-strikethrough@^2.0.0
+107 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-strikethrough cache-miss
+108 silly fetch manifest micromark-extension-gfm-table@^2.0.0
+109 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-table cache-miss
+110 silly fetch manifest micromark-extension-gfm-tagfilter@^2.0.0
+111 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-tagfilter cache-miss
+112 silly fetch manifest micromark-extension-gfm-task-list-item@^2.0.0
+113 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-task-list-item cache-miss
+114 silly fetch manifest micromark-util-combine-extensions@^2.0.0
+115 silly packumentCache full:https://registry.npmjs.org/micromark-util-combine-extensions cache-miss
+116 http cache https://registry.npmjs.org/mdast-util-gfm-footnote 73ms (cache hit)
+117 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-footnote set size:31706 disposed:false
+118 silly fetch manifest micromark-util-types@^2.0.0
+119 silly packumentCache full:https://registry.npmjs.org/micromark-util-types cache-miss
+120 http cache https://registry.npmjs.org/@types%2funist 78ms (cache hit)
+121 silly packumentCache full:https://registry.npmjs.org/@types%2funist set size:39215 disposed:false
+122 silly fetch manifest mdast-util-from-markdown@^2.0.0
+123 silly packumentCache full:https://registry.npmjs.org/mdast-util-from-markdown cache-miss
+124 http cache https://registry.npmjs.org/mdast-util-gfm-table 78ms (cache hit)
+125 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-table set size:76976 disposed:false
+126 silly fetch manifest micromark-util-types@^2.0.0
+127 silly packumentCache full:https://registry.npmjs.org/micromark-util-types cache-miss
+128 http cache https://registry.npmjs.org/mdast-util-from-markdown 84ms (cache hit)
+129 silly packumentCache full:https://registry.npmjs.org/mdast-util-from-markdown set size:149296 disposed:false
+130 silly fetch manifest mdast-util-to-markdown@^2.0.0
+131 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown cache-miss
+132 http cache https://registry.npmjs.org/mdast-util-gfm-strikethrough 86ms (cache hit)
+133 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-strikethrough set size:48239 disposed:false
+134 silly fetch manifest @types/unist@^3.0.0
+135 silly packumentCache full:https://registry.npmjs.org/@types%2funist cache-hit
+136 silly fetch manifest bail@^2.0.0
+137 silly packumentCache full:https://registry.npmjs.org/bail cache-miss
+138 http cache https://registry.npmjs.org/mdast-util-gfm-autolink-literal 91ms (cache hit)
+139 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-autolink-literal set size:49400 disposed:false
+140 silly fetch manifest devlop@^1.0.0
+141 silly packumentCache full:https://registry.npmjs.org/devlop cache-miss
+142 http cache https://registry.npmjs.org/mdast-util-to-markdown 91ms (cache hit)
+143 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown set size:179199 disposed:false
+144 silly fetch manifest is-plain-obj@^4.0.0
+145 silly packumentCache full:https://registry.npmjs.org/is-plain-obj cache-miss
+146 http cache https://registry.npmjs.org/micromark-extension-gfm-footnote 95ms (cache hit)
+147 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-footnote set size:60743 disposed:false
+148 silly fetch manifest trough@^2.0.0
+149 silly packumentCache full:https://registry.npmjs.org/trough cache-miss
+150 http cache https://registry.npmjs.org/micromark-extension-gfm-task-list-item 95ms (cache hit)
+151 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-task-list-item set size:64020 disposed:false
+152 silly fetch manifest vfile@^6.0.0
+153 silly packumentCache full:https://registry.npmjs.org/vfile cache-miss
+154 http cache https://registry.npmjs.org/mdast-util-gfm-task-list-item 101ms (cache hit)
+155 silly packumentCache full:https://registry.npmjs.org/mdast-util-gfm-task-list-item set size:51583 disposed:false
+156 http cache https://registry.npmjs.org/micromark-extension-gfm-table 101ms (cache hit)
+157 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-table set size:81061 disposed:false
+158 http cache https://registry.npmjs.org/micromark-extension-gfm-autolink-literal 104ms (cache hit)
+159 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-autolink-literal set size:86832 disposed:false
+160 http cache https://registry.npmjs.org/micromark-extension-gfm-tagfilter 107ms (cache hit)
+161 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-tagfilter set size:32464 disposed:false
+162 http cache https://registry.npmjs.org/micromark-util-combine-extensions 107ms (cache hit)
+163 silly packumentCache full:https://registry.npmjs.org/micromark-util-combine-extensions set size:28242 disposed:false
+164 http cache https://registry.npmjs.org/micromark-extension-gfm-strikethrough 111ms (cache hit)
+165 silly packumentCache full:https://registry.npmjs.org/micromark-extension-gfm-strikethrough set size:85945 disposed:false
+166 http cache https://registry.npmjs.org/mdast-util-to-markdown 51ms (cache hit)
+167 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown set size:179199 disposed:false
+168 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown dispose
+169 http cache https://registry.npmjs.org/mdast-util-from-markdown 64ms (cache hit)
+170 silly packumentCache full:https://registry.npmjs.org/mdast-util-from-markdown set size:149296 disposed:false
+171 silly packumentCache full:https://registry.npmjs.org/mdast-util-from-markdown dispose
+172 http cache https://registry.npmjs.org/micromark-util-types 63ms (cache hit)
+173 silly packumentCache full:https://registry.npmjs.org/micromark-util-types set size:32498 disposed:false
+174 http cache https://registry.npmjs.org/micromark-util-types 73ms (cache hit)
+175 silly packumentCache full:https://registry.npmjs.org/micromark-util-types set size:32498 disposed:false
+176 silly packumentCache full:https://registry.npmjs.org/micromark-util-types dispose
+177 http cache https://registry.npmjs.org/devlop 56ms (cache hit)
+178 silly packumentCache full:https://registry.npmjs.org/devlop set size:16868 disposed:false
+179 http cache https://registry.npmjs.org/is-plain-obj 54ms (cache hit)
+180 silly packumentCache full:https://registry.npmjs.org/is-plain-obj set size:17899 disposed:false
+181 http cache https://registry.npmjs.org/bail 63ms (cache hit)
+182 silly packumentCache full:https://registry.npmjs.org/bail set size:30511 disposed:false
+183 http cache https://registry.npmjs.org/trough 57ms (cache hit)
+184 silly packumentCache full:https://registry.npmjs.org/trough set size:46749 disposed:false
+185 http cache https://registry.npmjs.org/vfile 57ms (cache hit)
+186 silly packumentCache full:https://registry.npmjs.org/vfile set size:172678 disposed:false
+187 silly placeDep ROOT @types/unist@3.0.3 OK for: @types/mdast@4.0.4 want: *
+188 silly placeDep ROOT mdast-util-from-markdown@2.0.3 OK for: mdast-util-gfm@3.1.0 want: ^2.0.0
+189 silly placeDep ROOT mdast-util-gfm-autolink-literal@2.0.1 OK for: mdast-util-gfm@3.1.0 want: ^2.0.0
+190 silly placeDep ROOT mdast-util-gfm-footnote@2.1.0 OK for: mdast-util-gfm@3.1.0 want: ^2.0.0
+191 silly placeDep ROOT mdast-util-gfm-strikethrough@2.0.0 OK for: mdast-util-gfm@3.1.0 want: ^2.0.0
+192 silly placeDep ROOT mdast-util-gfm-table@2.0.0 OK for: mdast-util-gfm@3.1.0 want: ^2.0.0
+193 silly placeDep ROOT mdast-util-gfm-task-list-item@2.0.0 OK for: mdast-util-gfm@3.1.0 want: ^2.0.0
+194 silly placeDep ROOT mdast-util-to-markdown@2.1.2 OK for: mdast-util-gfm@3.1.0 want: ^2.0.0
+195 silly fetch manifest decode-named-character-reference@^1.0.0
+196 silly packumentCache full:https://registry.npmjs.org/decode-named-character-reference cache-miss
+197 silly fetch manifest mdast-util-to-string@^4.0.0
+198 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-string cache-miss
+199 silly fetch manifest micromark@^4.0.0
+200 silly packumentCache full:https://registry.npmjs.org/micromark cache-miss
+201 silly fetch manifest micromark-util-decode-numeric-character-reference@^2.0.0
+202 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-numeric-character-reference cache-miss
+203 silly fetch manifest micromark-util-decode-string@^2.0.0
+204 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-string cache-miss
+205 silly fetch manifest micromark-util-normalize-identifier@^2.0.0
+206 silly packumentCache full:https://registry.npmjs.org/micromark-util-normalize-identifier cache-miss
+207 silly fetch manifest micromark-util-symbol@^2.0.0
+208 silly packumentCache full:https://registry.npmjs.org/micromark-util-symbol cache-miss
+209 silly fetch manifest unist-util-stringify-position@^4.0.0
+210 silly packumentCache full:https://registry.npmjs.org/unist-util-stringify-position cache-miss
+211 silly fetch manifest ccount@^2.0.0
+212 silly packumentCache full:https://registry.npmjs.org/ccount cache-miss
+213 silly fetch manifest mdast-util-find-and-replace@^3.0.0
+214 silly packumentCache full:https://registry.npmjs.org/mdast-util-find-and-replace cache-miss
+215 silly fetch manifest micromark-util-character@^2.0.0
+216 silly packumentCache full:https://registry.npmjs.org/micromark-util-character cache-miss
+217 silly fetch manifest devlop@^1.1.0
+218 silly packumentCache full:https://registry.npmjs.org/devlop cache-hit
+219 silly fetch manifest micromark-util-normalize-identifier@^2.0.0
+220 silly packumentCache full:https://registry.npmjs.org/micromark-util-normalize-identifier cache-miss
+221 silly fetch manifest markdown-table@^3.0.0
+222 silly packumentCache full:https://registry.npmjs.org/markdown-table cache-miss
+223 silly fetch manifest longest-streak@^3.0.0
+224 silly packumentCache full:https://registry.npmjs.org/longest-streak cache-miss
+225 silly fetch manifest mdast-util-phrasing@^4.0.0
+226 silly packumentCache full:https://registry.npmjs.org/mdast-util-phrasing cache-miss
+227 http cache https://registry.npmjs.org/micromark-util-symbol 46ms (cache hit)
+228 silly packumentCache full:https://registry.npmjs.org/micromark-util-symbol set size:29566 disposed:false
+229 silly fetch manifest mdast-util-to-string@^4.0.0
+230 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-string cache-miss
+231 http cache https://registry.npmjs.org/decode-named-character-reference 51ms (cache hit)
+232 silly packumentCache full:https://registry.npmjs.org/decode-named-character-reference set size:24840 disposed:false
+233 silly fetch manifest micromark-util-classify-character@^2.0.0
+234 silly packumentCache full:https://registry.npmjs.org/micromark-util-classify-character cache-miss
+235 http cache https://registry.npmjs.org/micromark-util-decode-numeric-character-reference 53ms (cache hit)
+236 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-numeric-character-reference set size:21696 disposed:false
+237 silly fetch manifest micromark-util-decode-string@^2.0.0
+238 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-string cache-miss
+239 http cache https://registry.npmjs.org/mdast-util-to-string 55ms (cache hit)
+240 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-string set size:60380 disposed:false
+241 silly fetch manifest unist-util-visit@^5.0.0
+242 silly packumentCache full:https://registry.npmjs.org/unist-util-visit cache-miss
+243 http cache https://registry.npmjs.org/micromark 59ms (cache hit)
+244 silly packumentCache full:https://registry.npmjs.org/micromark set size:218079 disposed:false
+245 silly fetch manifest zwitch@^2.0.0
+246 silly packumentCache full:https://registry.npmjs.org/zwitch cache-miss
+247 http cache https://registry.npmjs.org/micromark-util-normalize-identifier 57ms (cache hit)
+248 silly packumentCache full:https://registry.npmjs.org/micromark-util-normalize-identifier set size:28578 disposed:false
+249 http cache https://registry.npmjs.org/mdast-util-find-and-replace 62ms (cache hit)
+250 silly packumentCache full:https://registry.npmjs.org/mdast-util-find-and-replace set size:53070 disposed:false
+251 http cache https://registry.npmjs.org/micromark-util-decode-string 67ms (cache hit)
+252 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-string set size:20340 disposed:false
+253 http cache https://registry.npmjs.org/micromark-util-normalize-identifier 69ms (cache hit)
+254 silly packumentCache full:https://registry.npmjs.org/micromark-util-normalize-identifier set size:28578 disposed:false
+255 silly packumentCache full:https://registry.npmjs.org/micromark-util-normalize-identifier dispose
+256 http cache https://registry.npmjs.org/micromark-util-character 69ms (cache hit)
+257 silly packumentCache full:https://registry.npmjs.org/micromark-util-character set size:41720 disposed:false
+258 http cache https://registry.npmjs.org/unist-util-stringify-position 72ms (cache hit)
+259 silly packumentCache full:https://registry.npmjs.org/unist-util-stringify-position set size:52357 disposed:false
+260 http cache https://registry.npmjs.org/longest-streak 68ms (cache hit)
+261 silly packumentCache full:https://registry.npmjs.org/longest-streak set size:31102 disposed:false
+262 http cache https://registry.npmjs.org/markdown-table 71ms (cache hit)
+263 silly packumentCache full:https://registry.npmjs.org/markdown-table set size:56516 disposed:false
+264 http cache https://registry.npmjs.org/ccount 80ms (cache hit)
+265 silly packumentCache full:https://registry.npmjs.org/ccount set size:30836 disposed:false
+266 http cache https://registry.npmjs.org/mdast-util-phrasing 75ms (cache hit)
+267 silly packumentCache full:https://registry.npmjs.org/mdast-util-phrasing set size:35124 disposed:false
+268 http cache https://registry.npmjs.org/micromark-util-decode-string 46ms (cache hit)
+269 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-string set size:20340 disposed:false
+270 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-string dispose
+271 http cache https://registry.npmjs.org/unist-util-visit 46ms (cache hit)
+272 silly packumentCache full:https://registry.npmjs.org/unist-util-visit set size:90557 disposed:false
+273 http cache https://registry.npmjs.org/mdast-util-to-string 57ms (cache hit)
+274 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-string set size:60380 disposed:false
+275 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-string dispose
+276 http cache https://registry.npmjs.org/micromark-util-classify-character 56ms (cache hit)
+277 silly packumentCache full:https://registry.npmjs.org/micromark-util-classify-character set size:29135 disposed:false
+278 http cache https://registry.npmjs.org/zwitch 48ms (cache hit)
+279 silly packumentCache full:https://registry.npmjs.org/zwitch set size:39712 disposed:false
+280 silly placeDep ROOT decode-named-character-reference@1.3.0 OK for: mdast-util-from-markdown@2.0.3 want: ^1.0.0
+281 silly placeDep ROOT devlop@1.1.0 OK for: mdast-util-from-markdown@2.0.3 want: ^1.0.0
+282 silly placeDep ROOT mdast-util-to-string@4.0.0 OK for: mdast-util-from-markdown@2.0.3 want: ^4.0.0
+283 silly placeDep ROOT micromark@4.0.2 OK for: mdast-util-from-markdown@2.0.3 want: ^4.0.0
+284 silly placeDep ROOT micromark-util-decode-numeric-character-reference@2.0.2 OK for: mdast-util-from-markdown@2.0.3 want: ^2.0.0
+285 silly placeDep ROOT micromark-util-decode-string@2.0.1 OK for: mdast-util-from-markdown@2.0.3 want: ^2.0.0
+286 silly placeDep ROOT micromark-util-normalize-identifier@2.0.1 OK for: mdast-util-from-markdown@2.0.3 want: ^2.0.0
+287 silly placeDep ROOT micromark-util-symbol@2.0.1 OK for: mdast-util-from-markdown@2.0.3 want: ^2.0.0
+288 silly placeDep ROOT micromark-util-types@2.0.2 OK for: mdast-util-from-markdown@2.0.3 want: ^2.0.0
+289 silly placeDep ROOT unist-util-stringify-position@4.0.0 OK for: mdast-util-from-markdown@2.0.3 want: ^4.0.0
+290 silly fetch manifest character-entities@^2.0.0
+291 silly packumentCache full:https://registry.npmjs.org/character-entities cache-miss
+292 silly fetch manifest dequal@^2.0.0
+293 silly packumentCache full:https://registry.npmjs.org/dequal cache-miss
+294 silly fetch manifest @types/debug@^4.0.0
+295 silly packumentCache full:https://registry.npmjs.org/@types%2fdebug cache-miss
+296 silly fetch manifest micromark-core-commonmark@^2.0.0
+297 silly packumentCache full:https://registry.npmjs.org/micromark-core-commonmark cache-miss
+298 silly fetch manifest micromark-factory-space@^2.0.0
+299 silly packumentCache full:https://registry.npmjs.org/micromark-factory-space cache-miss
+300 silly fetch manifest micromark-util-chunked@^2.0.0
+301 silly packumentCache full:https://registry.npmjs.org/micromark-util-chunked cache-miss
+302 silly fetch manifest micromark-util-encode@^2.0.0
+303 silly packumentCache full:https://registry.npmjs.org/micromark-util-encode cache-miss
+304 silly fetch manifest micromark-util-resolve-all@^2.0.0
+305 silly packumentCache full:https://registry.npmjs.org/micromark-util-resolve-all cache-miss
+306 silly fetch manifest micromark-util-sanitize-uri@^2.0.0
+307 silly packumentCache full:https://registry.npmjs.org/micromark-util-sanitize-uri cache-miss
+308 silly fetch manifest micromark-util-subtokenize@^2.0.0
+309 silly packumentCache full:https://registry.npmjs.org/micromark-util-subtokenize cache-miss
+310 http cache https://registry.npmjs.org/micromark-core-commonmark 29ms (cache hit)
+311 silly packumentCache full:https://registry.npmjs.org/micromark-core-commonmark set size:55807 disposed:false
+312 http cache https://registry.npmjs.org/character-entities 33ms (cache hit)
+313 silly packumentCache full:https://registry.npmjs.org/character-entities set size:36394 disposed:false
+314 http cache https://registry.npmjs.org/@types%2fdebug 34ms (cache hit)
+315 silly packumentCache full:https://registry.npmjs.org/@types%2fdebug set size:55727 disposed:false
+316 http cache https://registry.npmjs.org/micromark-util-chunked 35ms (cache hit)
+317 silly packumentCache full:https://registry.npmjs.org/micromark-util-chunked set size:28101 disposed:false
+318 http cache https://registry.npmjs.org/dequal 39ms (cache hit)
+319 silly packumentCache full:https://registry.npmjs.org/dequal set size:24037 disposed:false
+320 http cache https://registry.npmjs.org/micromark-util-resolve-all 37ms (cache hit)
+321 silly packumentCache full:https://registry.npmjs.org/micromark-util-resolve-all set size:27928 disposed:false
+322 http cache https://registry.npmjs.org/micromark-factory-space 41ms (cache hit)
+323 silly packumentCache full:https://registry.npmjs.org/micromark-factory-space set size:28447 disposed:false
+324 http cache https://registry.npmjs.org/micromark-util-subtokenize 40ms (cache hit)
+325 silly packumentCache full:https://registry.npmjs.org/micromark-util-subtokenize set size:41632 disposed:false
+326 http cache https://registry.npmjs.org/micromark-util-encode 42ms (cache hit)
+327 silly packumentCache full:https://registry.npmjs.org/micromark-util-encode set size:28579 disposed:false
+328 http cache https://registry.npmjs.org/micromark-util-sanitize-uri 44ms (cache hit)
+329 silly packumentCache full:https://registry.npmjs.org/micromark-util-sanitize-uri set size:32376 disposed:false
+330 silly placeDep ROOT character-entities@2.0.2 OK for: decode-named-character-reference@1.3.0 want: ^2.0.0
+331 silly placeDep ROOT dequal@2.0.3 OK for: devlop@1.1.0 want: ^2.0.0
+332 silly placeDep ROOT ccount@2.0.1 OK for: mdast-util-gfm-autolink-literal@2.0.1 want: ^2.0.0
+333 silly placeDep ROOT mdast-util-find-and-replace@3.0.2 OK for: mdast-util-gfm-autolink-literal@2.0.1 want: ^3.0.0
+334 silly placeDep ROOT micromark-util-character@2.1.1 OK for: mdast-util-gfm-autolink-literal@2.0.1 want: ^2.0.0
+335 silly fetch manifest escape-string-regexp@^5.0.0
+336 silly packumentCache full:https://registry.npmjs.org/escape-string-regexp cache-miss
+337 silly fetch manifest unist-util-is@^6.0.0
+338 silly packumentCache full:https://registry.npmjs.org/unist-util-is cache-miss
+339 silly fetch manifest unist-util-visit-parents@^6.0.0
+340 silly packumentCache full:https://registry.npmjs.org/unist-util-visit-parents cache-miss
+341 http cache https://registry.npmjs.org/unist-util-is 10ms (cache hit)
+342 silly packumentCache full:https://registry.npmjs.org/unist-util-is set size:79350 disposed:false
+343 http cache https://registry.npmjs.org/escape-string-regexp 13ms (cache hit)
+344 silly packumentCache full:https://registry.npmjs.org/escape-string-regexp set size:22244 disposed:false
+345 http cache https://registry.npmjs.org/unist-util-visit-parents 15ms (cache hit)
+346 silly packumentCache full:https://registry.npmjs.org/unist-util-visit-parents set size:103476 disposed:false
+347 silly placeDep node_modules/mdast-util-find-and-replace escape-string-regexp@5.0.0 OK for: mdast-util-find-and-replace@3.0.2 want: ^5.0.0
+348 silly placeDep ROOT unist-util-is@6.0.1 OK for: mdast-util-find-and-replace@3.0.2 want: ^6.0.0
+349 silly placeDep ROOT unist-util-visit-parents@6.0.2 OK for: mdast-util-find-and-replace@3.0.2 want: ^6.0.0
+350 silly placeDep ROOT markdown-table@3.0.4 OK for: mdast-util-gfm-table@2.0.0 want: ^3.0.0
+351 silly placeDep ROOT longest-streak@3.1.0 OK for: mdast-util-to-markdown@2.1.2 want: ^3.0.0
+352 silly placeDep ROOT mdast-util-phrasing@4.1.0 OK for: mdast-util-to-markdown@2.1.2 want: ^4.0.0
+353 silly placeDep ROOT micromark-util-classify-character@2.0.1 OK for: mdast-util-to-markdown@2.1.2 want: ^2.0.0
+354 silly placeDep ROOT unist-util-visit@5.1.0 OK for: mdast-util-to-markdown@2.1.2 want: ^5.0.0
+355 silly placeDep ROOT zwitch@2.0.4 OK for: mdast-util-to-markdown@2.1.2 want: ^2.0.0
+356 silly placeDep ROOT @types/debug@4.1.13 OK for: micromark@4.0.2 want: ^4.0.0
+357 silly placeDep ROOT micromark-core-commonmark@2.0.3 OK for: micromark@4.0.2 want: ^2.0.0
+358 silly placeDep ROOT micromark-factory-space@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+359 silly placeDep ROOT micromark-util-chunked@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+360 silly placeDep ROOT micromark-util-combine-extensions@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+361 silly placeDep ROOT micromark-util-encode@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+362 silly placeDep ROOT micromark-util-resolve-all@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+363 silly placeDep ROOT micromark-util-sanitize-uri@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+364 silly placeDep ROOT micromark-util-subtokenize@2.1.0 OK for: micromark@4.0.2 want: ^2.0.0
+365 silly fetch manifest micromark-factory-destination@^2.0.0
+366 silly packumentCache full:https://registry.npmjs.org/micromark-factory-destination cache-miss
+367 silly fetch manifest micromark-factory-label@^2.0.0
+368 silly packumentCache full:https://registry.npmjs.org/micromark-factory-label cache-miss
+369 silly fetch manifest micromark-factory-title@^2.0.0
+370 silly packumentCache full:https://registry.npmjs.org/micromark-factory-title cache-miss
+371 silly fetch manifest micromark-factory-whitespace@^2.0.0
+372 silly packumentCache full:https://registry.npmjs.org/micromark-factory-whitespace cache-miss
+373 silly fetch manifest micromark-util-html-tag-name@^2.0.0
+374 silly packumentCache full:https://registry.npmjs.org/micromark-util-html-tag-name cache-miss
+375 http cache https://registry.npmjs.org/micromark-factory-whitespace 19ms (cache hit)
+376 silly packumentCache full:https://registry.npmjs.org/micromark-factory-whitespace set size:28974 disposed:false
+377 http cache https://registry.npmjs.org/micromark-factory-destination 24ms (cache hit)
+378 silly packumentCache full:https://registry.npmjs.org/micromark-factory-destination set size:29173 disposed:false
+379 http cache https://registry.npmjs.org/micromark-factory-label 26ms (cache hit)
+380 silly packumentCache full:https://registry.npmjs.org/micromark-factory-label set size:33915 disposed:false
+381 http cache https://registry.npmjs.org/micromark-factory-title 27ms (cache hit)
+382 silly packumentCache full:https://registry.npmjs.org/micromark-factory-title set size:34302 disposed:false
+383 http cache https://registry.npmjs.org/micromark-util-html-tag-name 27ms (cache hit)
+384 silly packumentCache full:https://registry.npmjs.org/micromark-util-html-tag-name set size:29833 disposed:false
+385 silly placeDep ROOT micromark-factory-destination@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+386 silly placeDep ROOT micromark-factory-label@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+387 silly placeDep ROOT micromark-factory-title@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+388 silly placeDep ROOT micromark-factory-whitespace@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+389 silly placeDep ROOT micromark-util-html-tag-name@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+390 silly placeDep ROOT micromark-extension-gfm-autolink-literal@2.1.0 OK for: micromark-extension-gfm@3.0.0 want: ^2.0.0
+391 silly placeDep ROOT micromark-extension-gfm-footnote@2.1.0 OK for: micromark-extension-gfm@3.0.0 want: ^2.0.0
+392 silly placeDep ROOT micromark-extension-gfm-strikethrough@2.1.0 OK for: micromark-extension-gfm@3.0.0 want: ^2.0.0
+393 silly placeDep ROOT micromark-extension-gfm-table@2.1.1 OK for: micromark-extension-gfm@3.0.0 want: ^2.0.0
+394 silly placeDep ROOT micromark-extension-gfm-tagfilter@2.0.0 OK for: micromark-extension-gfm@3.0.0 want: ^2.0.0
+395 silly placeDep ROOT micromark-extension-gfm-task-list-item@2.1.0 OK for: micromark-extension-gfm@3.0.0 want: ^2.0.0
+396 silly placeDep ROOT bail@2.0.2 OK for: unified@11.0.5 want: ^2.0.0
+397 silly placeDep ROOT is-plain-obj@4.1.0 OK for: unified@11.0.5 want: ^4.0.0
+398 silly placeDep ROOT trough@2.2.0 OK for: unified@11.0.5 want: ^2.0.0
+399 silly placeDep ROOT vfile@6.0.3 OK for: unified@11.0.5 want: ^6.0.0
+400 silly fetch manifest vfile-message@^4.0.0
+401 silly packumentCache full:https://registry.npmjs.org/vfile-message cache-miss
+402 http cache https://registry.npmjs.org/vfile-message 20ms (cache hit)
+403 silly packumentCache full:https://registry.npmjs.org/vfile-message set size:81663 disposed:false
+404 silly placeDep ROOT vfile-message@4.0.3 OK for: vfile@6.0.3 want: ^4.0.0
+405 verbose type system
+406 verbose stack FetchError: request to https://registry.npmjs.org/@ai-sdk%2fgoogle failed, reason: 
+406 verbose stack     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+406 verbose stack     at ClientRequest.emit (node:events:508:28)
+406 verbose stack     at emitErrorEvent (node:_http_client:108:11)
+406 verbose stack     at _destroy (node:_http_client:963:9)
+406 verbose stack     at onSocketNT (node:_http_client:983:5)
+406 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+407 error code EACCES
+408 error errno EACCES
+409 error FetchError: request to https://registry.npmjs.org/@ai-sdk%2fgoogle failed, reason: 
+409 error     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+409 error     at ClientRequest.emit (node:events:508:28)
+409 error     at emitErrorEvent (node:_http_client:108:11)
+409 error     at _destroy (node:_http_client:963:9)
+409 error     at onSocketNT (node:_http_client:983:5)
+409 error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+409 error   code: 'EACCES',
+409 error   errno: 'EACCES',
+409 error   type: 'system',
+409 error   requiredBy: '.'
+409 error }
+410 error
+410 error The operation was rejected by your operating system.
+410 error It's possible that the file was already in use (by a text editor or antivirus),
+410 error or that you lack permissions to access it.
+410 error
+410 error If you believe this might be a permissions issue, please double-check the
+410 error permissions of the file and its containing directories, or try running
+410 error the command again as root/Administrator.
+411 silly unfinished npm timer reify 1774634953491
+412 silly unfinished npm timer reify:loadTrees 1774634953493
+413 verbose cwd C:\AntiGravity\Refynlabs
+414 verbose os Windows_NT 10.0.26200
+415 verbose node v24.14.0
+416 verbose npm  v11.9.0
+417 verbose exit 1
+418 verbose code 1
+419 error A complete log of this run can be found in: C:\AntiGravity\Refynlabs\tmp\npm-cache\_logs\2026-03-27T18_09_11_711Z-debug-0.log

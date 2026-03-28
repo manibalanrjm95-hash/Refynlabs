@@ -1,0 +1,20 @@
+name: product-strategy-engine
+description: >
+  Defines RefynLabs product roadmap, feature prioritization, and strategic direction.
+  Applies enterprise SaaS product strategy frameworks to guide build decisions,
+  market positioning, and competitive differentiation.
+triggers:
+  - "product roadmap"
+  - "feature prioritization"
+  - "product strategy"
+  - "what to build"
+  - "product decisions"
+capabilities:
+  - Prioritize features using ICE/RICE frameworks
+  - Evaluate build vs buy vs partner decisions
+  - Define enterprise SaaS pricing and packaging strategy
+  - Identify competitive moats and differentiation
+  - Structure product milestones and GTM phases
+dependencies:
+  - growth-engine
+version: "1.0.0"

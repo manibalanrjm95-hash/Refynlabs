@@ -1,0 +1,14 @@
+{
+  "name": "gemini-live-websocket-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal starter for Gemini Live API using raw WebSockets",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ws": "^8.18.3"
+  }
+}

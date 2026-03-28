@@ -1,0 +1,4 @@
+
+> refynlabs-voice-agent@1.0.0 dev
+> tsx watch src/agent.ts dev
+

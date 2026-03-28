@@ -1,0 +1,27 @@
+{
+  "name": "refynlabs-voice-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RefynLabs Direct Gemini Multimodal Live API Relay",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/agent.ts",
+    "dev:compiled": "tsx src/agent.ts",
+    "start": "tsx src/agent.ts",
+    "build": "tsc",
+    "start:compiled": "node dist/agent.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

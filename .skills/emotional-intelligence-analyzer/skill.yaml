@@ -1,0 +1,20 @@
+name: emotional-intelligence-analyzer
+description: >
+  Analyzes emotional and psychological signals in candidate responses. Detects
+  confidence, stress indicators, engagement level, and communication style patterns.
+triggers:
+  - "emotional intelligence"
+  - "confidence signals"
+  - "stress detection"
+  - "engagement analysis"
+  - "communication style"
+capabilities:
+  - Detect confidence vs uncertainty in language patterns
+  - Identify stress indicators (hedging, deflection, overexplanation)
+  - Measure engagement level through response richness
+  - Analyze self-awareness signals in answers
+  - Track emotional arc across interview duration
+dependencies:
+  - answer-quality-evaluator
+  - bias-mitigation-engine
+version: "1.0.0"

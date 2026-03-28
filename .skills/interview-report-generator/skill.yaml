@@ -1,0 +1,23 @@
+name: interview-report-generator
+description: >
+  Generates professional, enterprise-grade interview reports from completed sessions.
+  Produces structured PDF-ready reports with competency analysis, SWOT, strengths,
+  weaknesses, and hiring recommendation.
+triggers:
+  - "interview report"
+  - "generate report"
+  - "candidate report"
+  - "export report"
+  - "PDF report"
+capabilities:
+  - Generate structured interview summary
+  - Produce competency dimension analysis with scores
+  - Write SWOT analysis with transcript evidence
+  - Summarize strengths and development areas
+  - Format as enterprise-grade PDF document
+  - Include bias audit summary in report footer
+dependencies:
+  - candidate-evaluation-engine
+  - hiring-recommendation-engine
+  - interview-analytics
+version: "1.0.0"

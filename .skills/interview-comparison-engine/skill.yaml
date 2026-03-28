@@ -1,0 +1,25 @@
+name: interview-comparison-engine
+description: >
+  Enables structured comparison of multiple candidates for the same role, generating
+  side-by-side competency analysis, differentiated strengths profiles, and comparative
+  hiring recommendations. Designed for shortlist review sessions with hiring managers.
+triggers:
+  - "compare candidates"
+  - "side by side"
+  - "candidate comparison"
+  - "differentiate candidates"
+  - "shortlist comparison"
+  - "who is better"
+  - "compare shortlist"
+capabilities:
+  - Generate structured side-by-side candidate comparisons
+  - Identify differentiating signals between similar-scoring candidates
+  - Surface complementary vs redundant candidate profiles
+  - Generate hiring manager briefing documents
+  - Recommend interview order for panel reviews
+  - Flag when candidates are too close to differentiate without additional assessment
+dependencies:
+  - candidate-ranking-engine
+  - hiring-signal-aggregator
+  - candidate-knowledge-graph
+version: "1.0.0"

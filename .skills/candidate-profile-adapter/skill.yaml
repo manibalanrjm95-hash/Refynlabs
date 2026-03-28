@@ -1,0 +1,27 @@
+name: candidate-profile-adapter
+description: >
+  Adapts interview strategy, question selection, and evaluation approach based on
+  candidate profile characteristics — including career stage, role transition type,
+  non-linear career paths, and domain background. Ensures diverse candidate profiles
+  receive fair, contextually appropriate interviews.
+triggers:
+  - "candidate profile"
+  - "career change"
+  - "non-linear career"
+  - "career transition"
+  - "adapt to candidate"
+  - "profile adaptation"
+  - "career stage"
+capabilities:
+  - Detect candidate profile type from resume and opening answers
+  - Adapt question framing for career changers
+  - Adjust evaluation benchmarks for non-linear career paths
+  - Personalize interview approach for senior vs early-career candidates
+  - Flag profile-specific evaluation considerations for hiring managers
+  - Prevent penalization for non-traditional backgrounds
+dependencies:
+  - interviewer-engine
+  - behavioral-interview-framework
+  - candidate-context-memory
+  - bias-mitigation-engine
+version: "1.0.0"

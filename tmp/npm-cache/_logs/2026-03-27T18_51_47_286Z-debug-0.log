@@ -1,0 +1,71 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\AntiGravity\Refynlabs\.npmrc
+5 silly config load:file:C:\Users\manib\.npmrc
+6 silly config load:file:C:\Users\manib\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install @assistant-ui/react @assistant-ui/react-ai-sdk ai@6 @ai-sdk/react@3 @ai-sdk/openai
+8 verbose argv "install" "--no-audit" "--no-fund" "@assistant-ui/react" "@assistant-ui/react-ai-sdk" "ai@6" "@ai-sdk/react@3" "@ai-sdk/openai"
+9 verbose logfile logs-max:10 dir:C:\AntiGravity\Refynlabs\tmp\npm-cache\_logs\2026-03-27T18_51_47_286Z-
+10 verbose logfile C:\AntiGravity\Refynlabs\tmp\npm-cache\_logs\2026-03-27T18_51_47_286Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest @assistant-ui/react@^0.12.21
+16 silly packumentCache full:https://registry.npmjs.org/@assistant-ui%2freact cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/@assistant-ui%2freact 1512ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/@assistant-ui%2freact set size:1410969 disposed:false
+19 silly fetch manifest @types/react@^19.0.0
+20 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/@types%2freact 117ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2588986 disposed:false
+23 silly fetch manifest @types/react-dom@^19.0.0
+24 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 112ms (cache revalidated)
+26 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:429026 disposed:false
+27 silly fetch manifest react@^19.0.0
+28 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/react 279ms (cache revalidated)
+30 silly packumentCache full:https://registry.npmjs.org/react set size:6565280 disposed:false
+31 silly fetch manifest react-dom@^19.0.0
+32 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/react-dom 92ms (cache revalidated)
+34 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8722319 disposed:false
+35 silly fetch manifest @assistant-ui/react-ai-sdk@^1.3.16
+36 silly packumentCache full:https://registry.npmjs.org/@assistant-ui%2freact-ai-sdk cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/@assistant-ui%2freact-ai-sdk 1290ms (cache revalidated)
+38 silly packumentCache full:https://registry.npmjs.org/@assistant-ui%2freact-ai-sdk set size:381645 disposed:false
+39 silly fetch manifest ai@6
+40 silly packumentCache full:https://registry.npmjs.org/ai cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/ai 804ms (cache revalidated)
+42 silly packumentCache full:https://registry.npmjs.org/ai set size:4346555 disposed:false
+43 silly fetch manifest zod@^3.25.76 || ^4.1.8
+44 silly packumentCache full:https://registry.npmjs.org/zod cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/zod 62ms (cache revalidated)
+46 silly packumentCache full:https://registry.npmjs.org/zod set size:3489329 disposed:false
+47 silly fetch manifest @ai-sdk/react@3
+48 silly packumentCache full:https://registry.npmjs.org/@ai-sdk%2freact cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/@ai-sdk%2freact 1081ms (cache revalidated)
+50 silly packumentCache full:https://registry.npmjs.org/@ai-sdk%2freact set size:2201877 disposed:false
+51 silly fetch manifest @ai-sdk/openai@*
+52 silly packumentCache full:https://registry.npmjs.org/@ai-sdk%2fopenai cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/@ai-sdk%2fopenai 1542ms (cache miss)
+54 silly packumentCache full:https://registry.npmjs.org/@ai-sdk%2fopenai set size:undefined disposed:false
+55 silly placeDep ROOT @ai-sdk/openai@3.0.48 OK for: refynlabs@0.1.0 want: *
+56 silly placeDep ROOT @ai-sdk/react@3.0.143 REPLACE for: refynlabs@0.1.0 want: 3
+57 silly placeDep ROOT @assistant-ui/react@0.12.21 REPLACE for: refynlabs@0.1.0 want: ^0.12.21
+58 silly placeDep ROOT @assistant-ui/react-ai-sdk@1.3.16 REPLACE for: refynlabs@0.1.0 want: ^1.3.16
+59 silly placeDep ROOT ai@6.0.141 REPLACE for: refynlabs@0.1.0 want: 6
+60 silly reify moves {}
+61 http cache @ai-sdk/openai@https://registry.npmjs.org/@ai-sdk/openai/-/openai-3.0.48.tgz 0ms (cache hit)
+62 silly tarball no local data for @ai-sdk/openai@https://registry.npmjs.org/@ai-sdk/openai/-/openai-3.0.48.tgz. Extracting by manifest.
+63 http fetch GET 200 https://registry.npmjs.org/@ai-sdk/openai/-/openai-3.0.48.tgz 998ms (cache miss)
+64 silly ADD node_modules/@ai-sdk/openai
+65 verbose cwd C:\AntiGravity\Refynlabs
+66 verbose os Windows_NT 10.0.26200
+67 verbose node v24.14.0
+68 verbose npm  v11.9.0
+69 verbose exit 0
+70 info ok

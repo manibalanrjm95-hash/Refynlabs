@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Live Voice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #0a0e1a;
+        --surface: #111827;
+        --surface2: #1a2235;
+        --accent: #4f8ef7;
+        --accent2: #a78bfa;
+        --danger: #ef4444;
+        --text: #e2e8f0;
+        --muted: #64748b;
+        --border: #1e293b;
+        --glow: rgba(79, 142, 247, 0.35);
+      }
+
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-image:
+          radial-gradient(ellipse at 20% 20%, rgba(79,142,247,0.08) 0%, transparent 50%),
+          radial-gradient(ellipse at 80% 80%, rgba(167,139,250,0.06) 0%, transparent 50%);
+      }
+
+      .card {
+        width: min(480px, calc(100vw - 32px));
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 40px 36px;
+        box-shadow: 0 0 80px rgba(0,0,0,0.5), 0 0 40px var(--glow);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .header { text-align: center; }
+      .header h1 {
+        font-size: 1.6rem;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+        background: linear-gradient(135deg, var(--accent), var(--accent2));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .header p { color: var(--muted); font-size: 0.85rem; margin-top: 6px; font-weight: 300; }
+
+      .orb-wrap {
+        position: relative;
+        width: 140px;
+        height: 140px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .orb {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background: radial-gradient(circle at 35% 35%, var(--accent), #1e3a6e);
+        box-shadow: 0 0 30px var(--glow);
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+        user-select: none;
+      }
+      .orb.speaking {
+        animation: pulse 1.4s ease-in-out infinite;
+        box-shadow: 0 0 60px rgba(79,142,247,0.6), 0 0 20px var(--glow);
+      }
+      .orb.listening {
+        box-shadow: 0 0 60px rgba(167,139,250,0.6), 0 0 20px rgba(167,139,250,0.3);
+        background: radial-gradient(circle at 35% 35%, var(--accent2), #3b1d6e);
+        animation: pulse 0.8s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50%       { transform: scale(1.06); }
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        background: var(--surface2);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 6px 14px;
+        font-size: 0.8rem;
+        font-weight: 500;
+        color: var(--muted);
+        transition: all 0.3s;
+        min-width: 170px;
+        justify-content: center;
+      }
+      .badge .dot {
+        width: 7px; height: 7px;
+        border-radius: 50%;
+        background: var(--muted);
+        transition: background 0.3s;
+        flex-shrink: 0;
+      }
+      .badge.connected .dot  { background: #22c55e; }
+      .badge.connected       { color: #86efac; border-color: #166534; }
+      .badge.listening .dot  { background: var(--accent2); }
+      .badge.listening       { color: var(--accent2); border-color: rgba(167,139,250,0.4); }
+      .badge.speaking .dot   { background: var(--accent); animation: blink 0.8s step-end infinite; }
+      .badge.speaking        { color: var(--accent); border-color: rgba(79,142,247,0.4); }
+      .badge.error .dot      { background: var(--danger); }
+      .badge.error           { color: #fca5a5; border-color: #7f1d1d; }
+      @keyframes blink { 50% { opacity: 0; } }
+
+      .log {
+        width: 100%;
+        min-height: 80px;
+        max-height: 140px;
+        overflow-y: auto;
+        background: var(--surface2);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 12px 14px;
+        font-size: 0.75rem;
+        color: var(--muted);
+        line-height: 1.6;
+        font-family: "SF Mono", "Fira Code", monospace;
+        scrollbar-width: thin;
+        scrollbar-color: var(--border) transparent;
+      }
+
+      .btn {
+        padding: 14px 48px;
+        border: none;
+        border-radius: 999px;
+        font: 500 0.95rem "Inter", sans-serif;
+        cursor: pointer;
+        transition: transform 0.15s, box-shadow 0.15s, background 0.2s;
+        outline: none;
+      }
+      .btn-start {
+        background: linear-gradient(135deg, var(--accent), #6366f1);
+        color: #fff;
+        box-shadow: 0 4px 24px rgba(79,142,247,0.4);
+      }
+      .btn-start:hover  { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(79,142,247,0.5); }
+      .btn-start:active { transform: translateY(0); }
+      .btn-stop {
+        background: linear-gradient(135deg, #dc2626, #b91c1c);
+        color: #fff;
+        box-shadow: 0 4px 18px rgba(220,38,38,0.35);
+      }
+      .btn-stop:hover   { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(220,38,38,0.4); }
+      .btn-stop:active  { transform: translateY(0); }
+      .btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none !important; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="header">
+        <h1>✦ Gemini Live Voice</h1>
+        <p>Real-time audio streaming — no STT/TTS layers</p>
+      </div>
+
+      <div class="orb-wrap">
+        <div class="orb" id="orb">🎙️</div>
+      </div>
+
+      <div class="badge" id="badge">
+        <span class="dot"></span>
+        <span id="badge-text">Ready</span>
+      </div>
+
+      <div class="log" id="log">Waiting to start…</div>
+
+      <button class="btn btn-start" id="btn">Start Conversation</button>
+    </div>
+
+    <script type="module">
+      import { startVoiceSession, stopVoiceSession, isRunning, onVoiceResponse } from "./voice.js";
+
+      const btn = document.getElementById("btn");
+
+      btn.addEventListener("click", () => {
+        if (!isRunning()) {
+          startVoiceSession();
+        } else {
+          stopVoiceSession();
+        }
+      });
+
+      // Example usage of onVoiceResponse
+      onVoiceResponse((content) => {
+        if (content.modelTurn) {
+          console.log("[API] New voice response received", content.modelTurn);
+        }
+      });
+    </script>
+  </body>
+</html>

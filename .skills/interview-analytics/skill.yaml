@@ -1,0 +1,21 @@
+name: interview-analytics
+description: >
+  Analyzes interview data across candidates, roles, and time periods. Surfaces
+  hiring trends, skill gap patterns, interview quality metrics, and cohort
+  benchmarking insights via BigQuery.
+triggers:
+  - "interview analytics"
+  - "hiring trends"
+  - "skill gaps"
+  - "analytics dashboard"
+  - "interview metrics"
+capabilities:
+  - Query BigQuery for cross-candidate analytics
+  - Surface top skill gaps per role/department
+  - Track interview completion and dropout rates
+  - Measure time-to-hire and pipeline velocity
+  - Generate cohort comparison reports
+dependencies:
+  - talent-benchmarking
+  - recruiter-insights-engine
+version: "1.0.0"

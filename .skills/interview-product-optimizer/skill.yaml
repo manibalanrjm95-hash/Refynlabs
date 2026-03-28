@@ -1,0 +1,25 @@
+name: interview-product-optimizer
+description: >
+  Continuously improves the RefynLabs interview product by analyzing session quality
+  data, candidate experience signals, and evaluation accuracy metrics. Generates
+  product improvement recommendations backed by usage data and outcome tracking.
+triggers:
+  - "product improvement"
+  - "optimize interview"
+  - "interview quality"
+  - "product metrics"
+  - "improve platform"
+  - "product optimization"
+  - "UX optimization"
+capabilities:
+  - Analyze interview completion rates and dropout signals
+  - Track evaluation accuracy via hire outcome correlation
+  - Identify high-friction moments in candidate experience
+  - Generate prioritized product improvement recommendations
+  - Monitor question bank health and freshness
+  - Track interviewer persona performance across enterprises
+dependencies:
+  - interview-analytics
+  - interview-data-quality-monitor
+  - product-strategy-engine
+version: "1.0.0"

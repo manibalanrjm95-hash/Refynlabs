@@ -1,0 +1,242 @@
+"use client";
+
+import React, { useState } from "react";
+import { useRouter } from "next/navigation";
+import { HugeiconsIcon } from "@hugeicons/react";
+import {
+    User02Icon,
+    Briefcase01Icon,
+    Book02Icon,
+    Target02Icon,
+    Camera01Icon,
+    CheckmarkCircle01Icon,
+    Loading03Icon,
+} from "@hugeicons/core-free-icons";
+
+const UserProfileIcon = (props: any) => <HugeiconsIcon icon={User02Icon} {...props} />;
+const WorkIcon = (props: any) => <HugeiconsIcon icon={Briefcase01Icon} {...props} />;
+const EducationIcon = (props: any) => <HugeiconsIcon icon={Book02Icon} {...props} />;
+const GoalIcon = (props: any) => <HugeiconsIcon icon={Target02Icon} {...props} />;
+const SnapshotIcon = (props: any) => <HugeiconsIcon icon={Camera01Icon} {...props} />;
+const SaveIcon = (props: any) => <HugeiconsIcon icon={CheckmarkCircle01Icon} {...props} />;
+const LoaderIcon = (props: any) => <HugeiconsIcon icon={Loading03Icon} {...props} />;
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+
+export default function ProfilePage() {
+    const [isSaving, setIsSaving] = useState(false);
+
+    // Mock user state
+    const [profile, setProfile] = useState({
+        firstName: "Sarah",
+        lastName: "Chen",
+        email: "sarah.chen@example.com",
+        title: "Senior Product Engineer",
+        targetRole: "Staff Software Engineer",
+        targetCompanies: "Stripe, Vercel, OpenAI",
+        bio: "Full-stack engineer specializing in React and distributed systems. Looking to transition into a staff-level role focused on frontend architecture."
+    });
+
+    const router = useRouter();
+
+    const handleSave = () => {
+        setIsSaving(true);
+        // Simulate API call
+        setTimeout(() => {
+            setIsSaving(false);
+            router.push("/interview");
+        }, 1000);
+    };
+
+    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+        setProfile(prev => ({ ...prev, [e.target.name]: e.target.value }));
+    };
+
+    return (
+        <div className="flex flex-col gap-8">
+            {/* Header */}
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div className="flex flex-col gap-2">
+                    <div className="flex items-center gap-4">
+                        <UserProfileIcon className="h-8 w-8 text-primary" />
+                        <h2 className="text-3xl font-bold tracking-tight">Profile & Context</h2>
+                    </div>
+                    <p className="text-muted-foreground">
+                        Manage your personal details and provide context for the AI interviewer.
+                    </p>
+                </div>
+
+                <Button
+                    type="button"
+                    disabled={isSaving}
+                    onClick={handleSave}
+                    className="shrink-0"
+                >
+                    {isSaving ? <LoaderIcon className="h-4 w-4 animate-spin mr-2" /> : <SaveIcon className="h-4 w-4 mr-2" />}
+                    Save Changes
+                </Button>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                {/* Left Column: Avatar & Basic Info */}
+                <div className="space-y-8">
+                    {/* Avatar Card */}
+                    <Card className="flex flex-col items-center text-center">
+                        <CardContent className="pt-8">
+                            <div className="relative group cursor-pointer inline-block">
+                                <div className="h-28 w-28 rounded-full bg-muted border-4 border-background flex items-center justify-center overflow-hidden shadow-sm">
+                                    <span className="text-4xl font-bold text-muted-foreground">
+                                        {profile.firstName[0]}{profile.lastName[0]}
+                                    </span>
+                                </div>
+                                <div className="absolute inset-0 bg-black/60 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <SnapshotIcon className="h-6 w-6 text-white" />
+                                </div>
+                            </div>
+                            <div className="mt-4 space-y-1">
+                                <h3 className="text-xl font-bold">{profile.firstName} {profile.lastName}</h3>
+                                <p className="text-sm text-muted-foreground">{profile.title}</p>
+                            </div>
+                        </CardContent>
+                    </Card>
+
+                    {/* Timeline Widget */}
+                    <Card>
+                        <CardHeader>
+                            <CardTitle className="text-sm font-semibold">Experience Context</CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                            <div className="relative space-y-6 before:absolute before:inset-y-0 before:left-[11px] before:w-px before:bg-border">
+                                <div className="flex gap-4 items-start relative pl-8">
+                                    <div className="absolute left-0 h-6 w-6 rounded-full bg-background border-2 border-primary flex items-center justify-center shrink-0">
+                                        <WorkIcon className="h-3 w-3 text-primary" />
+                                    </div>
+                                    <div className="space-y-1">
+                                        <p className="text-sm font-semibold">{profile.title}</p>
+                                        <p className="text-[10px] text-muted-foreground uppercase font-bold tracking-wider">Current Company • 2023 - Present</p>
+                                    </div>
+                                </div>
+
+                                <div className="flex gap-4 items-start relative pl-8">
+                                    <div className="absolute left-0 h-6 w-6 rounded-full bg-background border-2 border-muted flex items-center justify-center shrink-0">
+                                        <EducationIcon className="h-3 w-3 text-muted-foreground" />
+                                    </div>
+                                    <div className="space-y-1">
+                                        <p className="text-sm font-semibold">B.S. Computer Science</p>
+                                        <p className="text-[10px] text-muted-foreground uppercase font-bold tracking-wider">University Name • 2016 - 2020</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </CardContent>
+                    </Card>
+                </div>
+
+                {/* Right Column: Edit Forms */}
+                <div className="lg:col-span-2 space-y-8">
+                    {/* Personal Details Form */}
+                    <Card>
+                        <CardHeader>
+                            <CardTitle className="text-lg font-bold flex items-center gap-2">
+                                <UserProfileIcon className="h-5 w-5 text-primary" /> Personal Details
+                            </CardTitle>
+                        </CardHeader>
+                        <CardContent className="space-y-6">
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div className="space-y-2">
+                                    <Label htmlFor="firstName" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">First Name</Label>
+                                    <Input
+                                        id="firstName"
+                                        name="firstName"
+                                        value={profile.firstName}
+                                        onChange={handleChange}
+                                    />
+                                </div>
+                                <div className="space-y-2">
+                                    <Label htmlFor="lastName" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Last Name</Label>
+                                    <Input
+                                        id="lastName"
+                                        name="lastName"
+                                        value={profile.lastName}
+                                        onChange={handleChange}
+                                    />
+                                </div>
+                            </div>
+
+                            <div className="space-y-2">
+                                <Label htmlFor="email" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Email Address</Label>
+                                <Input
+                                    id="email"
+                                    name="email"
+                                    type="email"
+                                    value={profile.email}
+                                    onChange={handleChange}
+                                    disabled
+                                    className="bg-muted"
+                                />
+                            </div>
+
+                            <div className="space-y-2">
+                                <Label htmlFor="title" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Current Title</Label>
+                                <Input
+                                    id="title"
+                                    name="title"
+                                    value={profile.title}
+                                    onChange={handleChange}
+                                />
+                            </div>
+                        </CardContent>
+                    </Card>
+
+                    {/* AI Context / Career Goals */}
+                    <Card>
+                        <CardHeader>
+                            <CardTitle className="text-lg font-bold flex items-center gap-2">
+                                <GoalIcon className="h-5 w-5 text-primary" /> Interview Intent & Goals
+                            </CardTitle>
+                            <CardDescription>
+                                The AI Interviewer uses this context to dynamically tailor your questions and evaluate your responses against specific industry standards.
+                            </CardDescription>
+                        </CardHeader>
+                        <CardContent className="space-y-6">
+                            <div className="space-y-2">
+                                <Label htmlFor="targetRole" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Target Role</Label>
+                                <Input
+                                    id="targetRole"
+                                    name="targetRole"
+                                    value={profile.targetRole}
+                                    onChange={handleChange}
+                                    placeholder="e.g. Senior Backend Engineer"
+                                />
+                            </div>
+
+                            <div className="space-y-2">
+                                <Label htmlFor="targetCompanies" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Target Companies / Industry</Label>
+                                <Input
+                                    id="targetCompanies"
+                                    name="targetCompanies"
+                                    value={profile.targetCompanies}
+                                    onChange={handleChange}
+                                    placeholder="e.g. FAANG, FinTech startups"
+                                />
+                            </div>
+
+                            <div className="space-y-2">
+                                <Label htmlFor="bio" className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Professional Bio / Focus Area</Label>
+                                <Textarea
+                                    id="bio"
+                                    name="bio"
+                                    value={profile.bio}
+                                    onChange={handleChange}
+                                    rows={4}
+                                />
+                            </div>
+                        </CardContent>
+                    </Card>
+                </div>
+            </div>
+        </div>
+    );
+}
